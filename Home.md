@@ -47,24 +47,19 @@ Have a look at some [screenshots](https://github.com/PTMagicians/PT-Magic/wiki/S
 ---
 
 # Get Started
-Download the latest release at https://github.com/PTMagicians/PT-Magic/releases
 
-## How does it work?
+### How does it work?
 Here is a short overview https://github.com/Legedric/ptmagic/wiki/How-it-works
 
+### How do I set it up?
 
-## How do I set it up?
+- Windows Setup (Recommended)[Start here](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Windows)
 
-### Windows Setup (Recommended)
-[Start here](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Windows)
+- Linux Setup [Start here](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Linux)
 
-### Linux Setup
-[Start here](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Linux)
+- MacOS Setup [Start here](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-MacOS)
 
-### MacOS Setup
-[Start here](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-MacOS)
-
-### Important
+#### - Important
 Please do not install PTMagic if you are already running PT Feeder. 
 Both tools write to Profit Trailer's settings files, which could lead to unintended side effects.
 
