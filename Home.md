@@ -6,25 +6,24 @@ PTMagic is the most complete, all-in-one addon, for the cryptocurrency trading b
 - It automates coin-specific settings, allowing your to protect your bot from poorly performing coins, or take advantage of coins that are performing well
 - It has fully developed graphical interface that allows you to view details about the status of Profit Trailer, view details about your current holdings, analyze your sales history, and calculate more accurate DCA limits
 
-## What do I need?
+## Requirements
+
+## Software
 - [Profit Trailer](http://www.profittrailer.com)
 - PTMagic runs on Windows, Linux, and MacOS
 
-## What exchanges are supported?
+### What exchanges are supported?
 PT Magic is currently working on **Bittrex**, **Binance** and **Poloniex**.
 
-## How much does it cost?
+### How much does it cost?
 It always has been, and always will be, totally __FREE!__
 
-## What does it look like?
+### What does it look like?
 Have a look at some [screenshots](https://github.com/PTMagicians/PT-Magic/wiki/Screenshots) 
-
-## How it works
-Here is a short explanation https://github.com/Legedric/ptmagic/wiki/How-it-works
 
 ---
 
-## Feature Highlights:
+# Feature Highlights:
 - Define multiple Profit Trailer **Global Settings** and use the Profit Trailer API to automatically modify the currently active PAIRS/DCA/INDICATORS settings in real time, according to changing market conditions.
 
 - Define multiple Profit Trailer **Single Market Settings** and use the Profit Trailer API to automatically modify any coin-specific settings in real-time, based on their individual behavior.  
@@ -48,8 +47,11 @@ Here is a short explanation https://github.com/Legedric/ptmagic/wiki/How-it-work
 # Get Started
 Download the latest release at https://github.com/PTMagicians/PT-Magic/releases
 
+## How does it work?
+Here is a short overview https://github.com/Legedric/ptmagic/wiki/How-it-works
+
+
 ## How do I set it up?
-Please follow the guide for your operating system. 
 
 ### Windows Setup (Recommended)
 [Start here](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Windows)
@@ -60,17 +62,20 @@ Please follow the guide for your operating system.
 ### MacOS Setup
 [Start here](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-MacOS)
 
-## Important: Please do not install PTMagic if you are already running PT Feeder. 
+### Important
+Please do not install PTMagic if you are already running PT Feeder. 
 Both tools write to Profit Trailer's settings files, which could lead to unintended side effects.
 
 ---
 
-## Do you offer support?
-If you experience any issues or have any suggestions for PT Magic, feel free to [create an issue here on github](https://github.com/PTMagicians/PT-Magic/issues) or visit the official [PT magic Discord Channel](https://discord.gg/KYmHMfk](https://discord.gg/KYmHMfk).  
+# Support
+- If you experience any issues or have any suggestions for PT Magic, feel free to [create an issue here on github](https://github.com/PTMagicians/PT-Magic/issues) 
 
-### There is also a Spanish Telegram cummunity for PT Magic which you may find here: https://t.me/PTMagic  
+- Visit the official [PTMagic Discord Channel](https://discord.gg/KYmHMfk](https://discord.gg/KYmHMfk).  
 
-### There is also a Chinese Telegram cummunity for PT Magic which you may find here: https://t.me/PTMagicCN
+-There is also a Spanish Telegram cummunity for PT Magic which you may find here: https://t.me/PTMagic  
+
+-There is also a Chinese Telegram cummunity for PT Magic which you may find here: https://t.me/PTMagicCN
 
 ---
 
@@ -78,10 +83,10 @@ If you experience any issues or have any suggestions for PT Magic, feel free to 
 ![Creative Commons Attribution-NonCommercial 4.0 International License](https://i.creativecommons.org/l/by-nc/4.0/88x31.png)  
 This work is licensed under a [Creative Commons Attribution-NonCommercial 4.0 International License](http://creativecommons.org/licenses/by-nc/4.0/).
 
-# Why are you doing all this for free?
+### Why are you doing all this for free?
 Because we can. Yes, it is as simple as that. Well... and because we have fun developing software.
 
-# Want to become a contributor?
+#### Want to become a contributor?
 Read our [CONTRIBUTING.md](https://github.com/Legedric/ptmagic/blob/master/CONTRIBUTING.md) and start working on your first pull request.
 
 # Disclaimer
