@@ -12,7 +12,7 @@ PTMagic is the most complete, all-in-one addon, for the cryptocurrency trading b
 
 ### Software
 - [Profit Trailer](http://www.profittrailer.com)
-- PTMagic runs on Windows, Linux, and MacOS
+- Windows, Linux, or MacOS
 
 ### What exchanges are supported?
 PT Magic is currently working on **Bittrex**, **Binance** and **Poloniex**.
@@ -70,9 +70,9 @@ Both tools write to Profit Trailer's settings files, which could lead to uninten
 
 - Visit the official [PTMagic Discord Channel](https://discord.gg/KYmHMfk](https://discord.gg/KYmHMfk).  
 
--There is also a Spanish Telegram cummunity for PT Magic which you may find here: https://t.me/PTMagic  
+- There is also a Spanish Telegram cummunity for PT Magic which you may find here: https://t.me/PTMagic  
 
--There is also a Chinese Telegram cummunity for PT Magic which you may find here: https://t.me/PTMagicCN
+- There is also a Chinese Telegram cummunity for PT Magic which you may find here: https://t.me/PTMagicCN
 
 ---
 
