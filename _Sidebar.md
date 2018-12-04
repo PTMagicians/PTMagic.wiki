@@ -1,4 +1,5 @@
 ### General
+- [Home](https://github.com/PTMagicians/PT-Magic/wiki)
 - [About PT Magic](https://github.com/Legedric/ptmagic/wiki/)
 - [How it works](https://github.com/Legedric/ptmagic/wiki/How-it-works)
 - [Screenshots](https://github.com/PTMagicians/PT-Magic/wiki/Screenshots)
