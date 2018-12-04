@@ -1,4 +1,4 @@
-Dashboard
+# Dashboard
 ![Imgur](https://i.imgur.com/82fTEZ5.jpg)
 
 # Market Analyzer
