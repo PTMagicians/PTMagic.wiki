@@ -80,7 +80,10 @@ Please do not run PTMagic at the same time you are running PT Feeder. Both tools
 This work is licensed under a [Creative Commons Attribution-NonCommercial 4.0 International License](http://creativecommons.org/licenses/by-nc/4.0/).
 
 ### Why are you doing all this for free?
-Because we can. Yes, it is as simple as that. Well... and because we have fun developing software.
+Because we can. Yes, it is as simple as that. Well... and because we have fun developing software.  
+
+### Why are there two master repositories with the for this project?
+After Legedric left the project, those of us committed to continuing the project made a clone of the project in December 2018 in order to more easily access, administer, and further develop the project.
 
 ### Want to become a contributor?
 We are always looking for help trouble-shooting, improving the code, adding new features, and generally making PTMagic the best product we can!  
