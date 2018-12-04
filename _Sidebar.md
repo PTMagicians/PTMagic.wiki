@@ -21,7 +21,7 @@
 - [Manually Updating Settings](https://github.com/PTMagicians/PT-Magic/wiki/Manually-updating-settings)
 
 ### Guides
-- [Updating PT Magic](https://github.com/PTMagicians/PT-Magicc/wiki/Updating-PT-Magic)
+- [Updating PT Magic](https://github.com/PTMagicians/PT-Magic/wiki/Updating-PT-Magic)
 - [Migrate to PT 2.0](https://github.com/PTMagicians/PT-Magic/wiki/Migrate-PTM-for-PT-2.0)
 - [Editing JSON files](https://github.com/PTMagicians/PT-Magic/wiki/Editing-JSON-files)
 - [Writing Properties](https://github.com/PTMagicians/PT-Magic/wiki/Writing-Properties)
