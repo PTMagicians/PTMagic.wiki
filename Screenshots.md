@@ -1,24 +1,26 @@
 Dashboard
 ![Imgur](https://i.imgur.com/82fTEZ5.jpg)
 
-Market Analyzer
+# Market Analyzer
 ![Imgur](https://i.imgur.com/Gp0YOxO.jpg)
 
-Bag Analyzer
-![Imgur](https://i.imgur.com/ilq1nan.jpg)
-
-Sales Analyzer
+# Sales Analyzer
 ![Imgur](https://i.imgur.com/gsRrO7m.jpg)
 
-Status and Summary
+# DCA Analyzer
+![Imgur](https://i.imgur.com/9i6Eila.jpg)
+
+# Bag Analyzer
+![Imgur](https://i.imgur.com/ilq1nan.jpg)
+
+# Status and Summary
 ![Imgur](https://i.imgur.com/Dnl91vg.jpg)
 
-Settings Interface
+# Settings Interface
 ![Imgur](https://i.imgur.com/MwAenAG.jpg)
 
-Coin Setting Status
+# Coin Setting Status
 ![Imgur](https://i.imgur.com/JfBnWWh.jpg)
 
-Preset Files Editor
+# Preset Files Editor
 ![Imgur](https://i.imgur.com/VL4c0In.jpg)
-
