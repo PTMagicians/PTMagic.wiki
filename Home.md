@@ -67,7 +67,7 @@ Please do not run PTMagic at the same time you are running PT Feeder. Both tools
 # Support
 - If you experience any issues or have any suggestions for PT Magic, feel free to [create an issue here on github](https://github.com/PTMagicians/PT-Magic/issues) 
 
-- Visit the official [PTMagic Discord Channel](https://discord.gg/KYmHMfk](https://discord.gg/KYmHMfk).  
+- Visit the official [PTMagic Discord Channel](https://discord.gg/KYmHMfk).  
 
 - There is also a Spanish Telegram community for PT Magic which you may find here: https://t.me/PTMagic  
 
