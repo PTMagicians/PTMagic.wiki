@@ -83,7 +83,7 @@ This work is licensed under a [Creative Commons Attribution-NonCommercial 4.0 In
 Because we can. Yes, it is as simple as that. Well... and because we have fun developing software.  
 
 ### Why are there two repositories for this project?
-After Legedric left the project, those of us committed to continuing the project made a clone of the project in December 2018 in order to more easily access, administer, and further develop the project.
+After Legedric left the project, those of us committed to continuing the project made a clone of the project in December 2018 in order to more easily access, administer, and further develop the project.  The original repository still contains a history of older issues and enhancement requests for future reference.
 
 ### Want to become a contributor?
 We are always looking for help trouble-shooting, improving the code, adding new features, and generally making PTMagic the best product we can!  
