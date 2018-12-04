@@ -26,21 +26,21 @@ PTMagic is the most complete, all-in-one addon for the cryptocurrency trading bo
 ---
 
 # Feature Highlights:
-- Define multiple Profit Trailer **Global Settings** and use the Profit Trailer API to automatically modify the currently active PAIRS/DCA/INDICATORS settings in real time, according to changing market conditions.
+- Define multiple Profit Trailer **Global Settings** to automatically modify the currently active PAIRS/DCA/INDICATORS settings in real time, based on current market conditions.
 
-- Define multiple Profit Trailer **Single Market Settings** and use the Profit Trailer API to automatically modify any coin-specific settings in real-time, based on their individual behavior.  
+- Define multiple Profit Trailer **Single Market Settings** to automatically modify any coin-specific settings in real-time, based on each coin's individual behavior.  
 
-- By combining the **Global Settings** and **Single Market Settings** PTMagic allows you to create a robust and dynamic trading strategy to ensure more protection and versatility than any single strategy can provide -- without constant supervision and intervention.
+- CombinE **Global Settings** and **Single Market Settings** to create a robust and dynamic trading strategy which ensures more protection and versatility than any single strategy can provide -- without constant supervision and intervention!
 
-- **Watch what your bot is thinking in real time**, with a simple GUI interface showing the status of current buy strategies in your possible buy list, as well as the current status of your sell strategies for all the coins you currently hold.
+- **Watch what your bot is thinking in real time** with a detailed interface that displays the buy strategy status of coins in your possible buy list, as well as the sell strategy status for all the coins you currently hold.
 
-- See a simple representations of **current market conditions**, as well as the current trends in various timeframes, for every coin on your exchange.
+- See a live representation of **current market conditions**, as well as the live trends for every coin on your exchange.
 
 - A **complete sales history and analysis** including a list of your best performing coins, as well as projections for the next year based on your past performance.
 
-- A **bag analyzer** showing detailed buy and sell data for coins you currently hold, including an embeded trading view chart for each coin.
+- A **bag analyzer** showing detailed buy and sell data for coins you currently hold, including an embedded trading view chart for each coin.
 
-- An **automated DCA calcuulator** that reads your current Profit Trailer settings, and generates a more accurate view of projected DCA costs using actual coin costs and your current DCA buy triggers and buy percentages.
+- An **automated DCA calculator** that reads your current Profit Trailer settings, and generates a more accurate view of projected DCA costs using actual coin costs and your current DCA buy triggers and buy percentages.
 
 - A complete **wiki and Discord community** to help you refine your strategies and understand how to take advantage of the full potential of Profit Trailer using PTMagic.
 
