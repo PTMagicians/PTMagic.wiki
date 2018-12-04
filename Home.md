@@ -15,13 +15,13 @@ PTMagic is the most complete, all-in-one addon for the cryptocurrency trading bo
 - Windows, Linux, or MacOS
 
 ### What exchanges are supported?
-PT Magic is currently working on **Bittrex**, **Binance** and **Poloniex**.
+- PT Magic is currently working on **Bittrex**, **Binance** and **Poloniex**.
 
 ### How much does it cost?
-It always has been, and always will be, totally __FREE!__
+- It always has been, and always will be, totally __FREE!__
 
 ### What does it look like?
-Have a look at some [screenshots](https://github.com/PTMagicians/PT-Magic/wiki/Screenshots) 
+- Have a look at some [screenshots](https://github.com/PTMagicians/PT-Magic/wiki/Screenshots) 
 
 ---
 
@@ -49,7 +49,7 @@ Have a look at some [screenshots](https://github.com/PTMagicians/PT-Magic/wiki/S
 # Get Started
 
 ### How does it work?
-Here is a short overview https://github.com/Legedric/ptmagic/wiki/How-it-works
+Here is a [short overview](https://github.com/Legedric/ptmagic/wiki/How-it-works)
 
 ### How do I set it up?
 
@@ -70,9 +70,9 @@ Both tools write to Profit Trailer's settings files, which could lead to uninten
 
 - Visit the official [PTMagic Discord Channel](https://discord.gg/KYmHMfk](https://discord.gg/KYmHMfk).  
 
-- There is also a Spanish Telegram cummunity for PT Magic which you may find here: https://t.me/PTMagic  
+- There is also a Spanish Telegram community for PT Magic which you may find here: https://t.me/PTMagic  
 
-- There is also a Chinese Telegram cummunity for PT Magic which you may find here: https://t.me/PTMagicCN
+- There is also a Chinese Telegram community for PT Magic which you may find here: https://t.me/PTMagicCN
 
 ---
 
@@ -85,7 +85,7 @@ Because we can. Yes, it is as simple as that. Well... and because we have fun de
 
 ### Want to become a contributor?
 We are always looking for help trouble-shooting, improving the code, adding new features, and generally making PTMagic the best product we can!  
-- If you have experience coding, please read our [CONTRIBUTING.md](https://github.com/Legedric/ptmagic/blob/master/CONTRIBUTING.md) and start working on your first pull request.
+- If you have experience coding, please read our [CONTRIBUTING.md](https://github.com/PTMagicians/PT-Magic/blob/master/CONTRIBUTING.md) and start working on your first pull request.
 
 ---
 
