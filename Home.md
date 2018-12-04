@@ -60,7 +60,7 @@ PTMagic is the most complete, all-in-one addon for the cryptocurrency trading bo
 - MacOS Setup [Start here](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-MacOS)
 
 #### Important!
-- Please do not install PTMagic if you are already running PT Feeder. Both tools write to Profit Trailer's settings files, which could lead to unintended side effects.
+Please do not install PTMagic if you are already running PT Feeder. Both tools write to Profit Trailer's settings files, which could lead to unintended side effects.
 
 ---
 
