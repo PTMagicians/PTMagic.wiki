@@ -86,11 +86,12 @@ This work is licensed under a [Creative Commons Attribution-NonCommercial 4.0 In
 ### Why are you doing all this for free?
 Because we can. Yes, it is as simple as that. Well... and because we have fun developing software.
 
-#### Want to become a contributor?
-Read our [CONTRIBUTING.md](https://github.com/Legedric/ptmagic/blob/master/CONTRIBUTING.md) and start working on your first pull request.
+### Want to become a contributor?
+We are always looking for help trouble-shooting, improving the code, adding new features, and generally making PTMagic the best product we can!  
+- If you have experience coding, please read our [CONTRIBUTING.md](https://github.com/Legedric/ptmagic/blob/master/CONTRIBUTING.md) and start working on your first pull request.
 
 # Disclaimer
-By using or simply downloading Profit Trailer Magic you understand and accept the following Terms of Use:  
+By using, or simply downloading, Profit Trailer Magic you understand and accept the following Terms of Use:  
 - Profit Trailer Magic is provided "AS IS" without warranty of any kind
 - Profit Trailer Magic is able to remove or limit any features at any time
 - Profit Trailer Magic may not be accounted for any loss of data or misbehaviour
