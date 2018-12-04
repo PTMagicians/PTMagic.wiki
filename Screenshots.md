@@ -19,7 +19,7 @@
 # Settings Interface
 ![Imgur](https://i.imgur.com/MwAenAG.jpg)
 
-# Coin Setting Status
+# Coin-Specific Status
 ![Imgur](https://i.imgur.com/JfBnWWh.jpg)
 
 # Preset Files Editor
