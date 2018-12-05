@@ -2,7 +2,7 @@
 
 ![](https://i.imgur.com/urBObzs.png)
 
-As you can see in the example you can have multiple sets of triggers for multiple market trends with different time frames. All this is defined by you in the **settings.analyzer.json** file. For a reference of all settings please have a look at the [analyzer settings](https://github.com/Legedric/ptmagic/wiki/settings.analyzer) page in this Wiki.
+As you can see in the example you can have multiple sets of triggers for multiple market trends with different time frames. All this is defined by you in the **settings.analyzer.json** file. For a reference of all settings please have a look at the [analyzer settings](https://github.com/PTMagicians/PT-Magic/wiki/settings.analyzer) page in this Wiki.
 
 ## Defining market trends
 
