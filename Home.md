@@ -49,15 +49,15 @@ PTMagic is the most complete, all-in-one addon for the cryptocurrency trading bo
 # Get Started
 
 ### How does it work?
-- Here is a [short overview](https://github.com/Legedric/ptmagic/wiki/How-it-works)
+- Here is a [short overview](https://github.com/PTMagicians/PT-Magic/wiki/How-it-works)
 
 ### How do I set it up?
 
-- Windows Setup (Recommended)[Start here](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Windows)
+- Windows Setup (Recommended)[Start here](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-Windows)
 
-- Linux Setup [Start here](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Linux)
+- Linux Setup [Start here](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-Linux)
 
-- MacOS Setup [Start here](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-MacOS)
+- MacOS Setup [Start here](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-MacOS)
 
 #### Important!
 Please do not run PTMagic at the same time you are running PT Feeder. Both tools write to Profit Trailer's settings files, which could lead to unintended side effects.
