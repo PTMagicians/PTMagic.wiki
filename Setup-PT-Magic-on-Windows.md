@@ -9,4 +9,4 @@
 
 3. **Start BOTH setups** and follow the instructions   
 
-4. Follow the PT Magic [Setup Guide](https://github.com/Legedric/ptmagic/wiki/Setup-Guide)
+4. Follow the PT Magic [Setup Guide](https://github.com/PTMagicians/PT-Magic/wiki/Setup-Guide)
