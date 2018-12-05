@@ -1,8 +1,8 @@
-1. Follow the instructions ofr your operating system ([Windows](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Windows), [Linux](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-Linux), [MacOS](https://github.com/Legedric/ptmagic/wiki/Setup-PT-Magic-on-MacOS))
+1. Follow the instructions ofr your operating system ([Windows](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-Windows), [Linux](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-Linux), [MacOS](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-MacOS))
 
 2. **Download** and extract the latest release (ZIP) of PT Magic:
 
-   https://github.com/Legedric/ptmagic/releases  
+   https://github.com/PTMagicians/PT-Magic/releases  
 
 3. **Unpack** the ZIP file to a location you want to use for PT Magic
 
@@ -57,4 +57,4 @@ _Hint:_ Only copy the files that are meant for your trading currency! Not both f
 13. **Navigate** to http://localhost:5000 **on the same machine/server** to open the monitor  
    _Hint:_ Change the 5000 to the port you specified in your "settings.general.json" file. 5000 is the default port for the PT Magic monitor.
 
-14. If something is not working as expected please have a look at our [Post Install Checklist](https://github.com/Legedric/ptmagic/wiki/Post-Install-Checklist) and [FAQ](https://github.com/Legedric/ptmagic/wiki/FAQ-and-Tips).
+14. If something is not working as expected please have a look at our [Post Install Checklist](https://github.com/PTMagicians/PT-Magic/wiki/Post-Install-Checklist) and [FAQ](https://github.com/PTMagicians/PT-Magic/wiki/FAQ-and-Tips).
