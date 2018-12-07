@@ -3,7 +3,7 @@ This checklist will help you to verify your installation and to find a solution 
 If you do net find a solution for your problem feel free to raise an issue in our issue tracker. There is also a [Discord channel](https://discordapp.com/invite/NgS52wj) now where you might get answers.
 
 ### Profit Trailer path is correct
-Make sure the path in your **settings.general.json** points to the folder where **Profit Trailer** is installed ([Details](https://github.com/Legedric/ptmagic/wiki/settings.general)).
+Make sure the path in your **settings.general.json** points to the folder where **Profit Trailer** is installed ([Details](https://github.com/PTMagicians/PTMagic/wiki/settings.general)).
 
 ![](https://i.imgur.com/Mu4pvi4.png)
 
@@ -16,7 +16,7 @@ For the monitor to work you need to set this path in the **appsettings.json** in
 `FATAL - Error loading configuration! System.FormatException Could not parse the JSON file`
 
 ### Exchange is correct
-Make sure you set the right exchange in your **settings.general.json** ([Details](https://github.com/Legedric/ptmagic/wiki/settings.general)).
+Make sure you set the right exchange in your **settings.general.json** ([Details](https://github.com/PTMagicians/PTMagic/wiki/settings.general)).
 
 ![](https://i.imgur.com/k8Ez4IT.png)
 
@@ -44,7 +44,7 @@ This indicates that the webserver is running at port 5000 now. If you changed th
 **Important:** Leave this window open!
 
 ### Start Balance is set
-Make sure you set a start balance in your **settings.general.json** ([Details](https://github.com/Legedric/ptmagic/wiki/settings.general)).
+Make sure you set a start balance in your **settings.general.json** ([Details](https://github.com/PTMagicians/PTMagic/wiki/settings.general)).
 
 ![](https://i.imgur.com/eLyjtnE.png)
 
