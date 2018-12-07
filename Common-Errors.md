@@ -21,7 +21,7 @@ If you setup the **Profit Trailer** path in "settings.general.json" and "Monitor
 ### Ticker update failed! - PTMagic Monitor failed to update data.
 
 This is often caused by an incorrect *TimezoneOffset* in settings.general.json    
-See:  [settings.general.json](https://github.com/Legedric/ptmagic/wiki/settings.general#timezoneoffset)
+See:  [settings.general.json](https://github.com/PTMagicians/PTMagic/wiki/settings.general#timezoneoffset)
 
 ### Missing DLL(s) on older windows versions
 
