@@ -10,7 +10,7 @@
 
 2. **Download** latest release (ZIP) of PT Magic:
 
-   https://github.com/Legedric/ptmagic/releases  
+   https://github.com/PTMagicians/PTMagic/releases  
 
 3. **Unpack** the ZIP file to a temporary location
 
