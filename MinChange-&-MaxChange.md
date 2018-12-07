@@ -1,4 +1,4 @@
-As some people may get confused by the variables called _MinChange_ and _MaxChange_ in our triggers in [settings-analyzer.json](https://github.com/Legedric/ptmagic/wiki/settings.analyzer) we want to explain these two variables and give some usage examples.
+As some people may get confused by the variables called _MinChange_ and _MaxChange_ in our triggers in [settings-analyzer.json](https://github.com/PTMagicians/PTMagic/wiki/settings.analyzer) we want to explain these two variables and give some usage examples.
 
 In general _MinChange_ and _MaxChange_ are working as brackets for our triggers. But instead of lengthy text explanations let's jump right into an example taken from our default settings of PT Magic for the global setting "BearSighted".
 
