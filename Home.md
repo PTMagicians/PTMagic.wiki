@@ -53,7 +53,7 @@ PTMagic is the most complete, all-in-one addon for the cryptocurrency trading bo
 
 ### How do I set it up?
 
-- Windows Setup (Recommended)[Start here](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-Windows)
+- Windows Setup [Start here](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-Windows)
 
 - Linux Setup [Start here](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-Linux)
 
