@@ -1,4 +1,4 @@
-1. Follow the instructions ofr your operating system ([Windows](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-Windows), [Linux](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-Linux), [MacOS](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-MacOS))
+1. Follow the instructions of your operating system ([Windows](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-Windows), [Linux](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-Linux), [MacOS](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-MacOS))
 
 2. **Download** and extract the latest release (ZIP) of PT Magic:
 
