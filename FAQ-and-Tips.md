@@ -1,5 +1,5 @@
 ### Specifying Coin-Pairs
-Unlike Profit Trailer, your base currency is never defined in the PTM settings.  Therefore, any setting in the setting.analyzer.json that requires you to specify a coin (e.g., [IgnoredMarkets](https://github.com/PTMagicians/PTMagic/wiki/settings.analyzer#ignoredmarkets) or [AllowedMarkets](https://github.com/PTMagicians/PTMagic/wiki/settings.analyzer#allowedmarkets)) requires that you specify the complete pair, according to **your exchange's accepted style**.  For example: "IgnoredMarkets": "VENBTC, HSRBTC, RPXBTC" 
+Unlike Profit Trailer, your base currency is never defined in the PTM settings.  Therefore, any setting in **setting.analyzer.json** that requires you to specify a coin (e.g., [IgnoredMarkets](https://github.com/PTMagicians/PTMagic/wiki/settings.analyzer#ignoredmarkets) or [AllowedMarkets](https://github.com/PTMagicians/PTMagic/wiki/settings.analyzer#allowedmarkets)) requires that you specify the complete pair, according to **your exchange's accepted style**.  For example: "IgnoredMarkets": "VENBTC, HSRBTC, RPXBTC" 
 
 ### Multiple instances of PT Magic
 If you have more than one **Profit Trailer** bot, you also can install and start multiple instances of **PT Magic**.
