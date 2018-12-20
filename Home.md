@@ -1,6 +1,4 @@
-![]()
 
-![]()
 ![](https://i.imgur.com/7bmfIZQ.jpg)
 ***
 # What is PTMagic?
