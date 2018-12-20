@@ -40,7 +40,7 @@ PTMagic is the most complete, all-in-one addon for the cryptocurrency trading bo
 
 - A **bag analyzer** showing detailed buy and sell data for coins you currently hold, including an embedded trading view chart for each coin.
 
-- An **automated DCA calculator** that reads your current Profit Trailer settings, and generates a more accurate view of projected DCA costs using actual coin costs and your current DCA buy triggers and buy percentages.
+- An **automated DCA calculator** that reads your current Profit Trailer settings, and generates a more accurate view of projected DCA costs using actual coin costs and your currently active DCA buy triggers and buy percentages.
 
 - A complete **[wiki](https://github.com/PTMagicians/PT-Magic/wiki) and [Discord community](https://discord.gg/KYmHMfk)** to help you refine your strategies and understand how to take advantage of the full potential of Profit Trailer using PTMagic.
 
