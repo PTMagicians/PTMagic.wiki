@@ -32,7 +32,7 @@ PTMagic is the most complete, all-in-one addon for the cryptocurrency trading bo
 
 - CombinE **Global Settings** and **Single Market Settings** to create a robust and dynamic trading strategy which ensures more protection and versatility than any single strategy can provide -- without constant supervision and intervention!
 
-- **Watch what your bot is thinking in real time** with a detailed interface that displays the buy strategy status of coins in your possible buy list, as well as the sell strategy status for all the coins you currently hold.
+- **Watch what your bot is thinking in real time** with a detailed interface that displays the buy strategy status for coins in your possible buy list, as well as the DCA buy strategy status and sell strategy status for the coins you currently hold.
 
 - See a live representation of **current market conditions**, as well as the live trends for every coin on your exchange.
 
