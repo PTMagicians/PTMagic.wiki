@@ -36,7 +36,7 @@ PTMagic is the most complete, all-in-one addon for the cryptocurrency trading bo
 
 - See a live representation of **current market conditions**, as well as the live trends for every coin on your exchange.
 
-- A **complete sales history and analysis** including a list of your best performing coins, as well as projections for the next year based on your past performance.
+- A **complete sales history and analysis** including a list of your best performing coins, as well as dynamic projections for the upcoming year based on past performance.
 
 - A **bag analyzer** showing detailed buy and sell data for coins you currently hold, including an embedded trading view chart for each coin.
 
