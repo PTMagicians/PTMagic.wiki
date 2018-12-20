@@ -12,6 +12,7 @@ PTMagic is the most complete, all-in-one addon for the crypto-currency trading b
 
 ## Approved PT Add-On
 PTMagic has been thoroughly reviewed and examined, and is [officially approved](https://wiki.profittrailer.com/doku.php?id=third_party_resources) by the Profit Trailer team for use with their product.
+
 ![Imgur](https://i.imgur.com/ftdu5pR.png)
 
 
