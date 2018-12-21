@@ -19,5 +19,5 @@
 # Settings Interface
 ![Imgur](https://i.imgur.com/MwAenAG.jpg)
 
-# Coin-Specific Status
+# Single-Market Settings (Coin-Specific)
 ![Imgur](https://i.imgur.com/JfBnWWh.jpg)
