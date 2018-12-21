@@ -21,6 +21,3 @@
 
 # Coin-Specific Status
 ![Imgur](https://i.imgur.com/JfBnWWh.jpg)
-
-# Preset Files Editor
-![Imgur](https://i.imgur.com/VL4c0In.jpg)
