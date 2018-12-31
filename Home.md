@@ -36,7 +36,7 @@ PTMagic has been thoroughly reviewed and examined, and is [officially approved](
 ---
 
 # Feature Highlights:
-- Define multiple Profit Trailer **Global Settings** to automatically modify the currently active PAIRS/DCA/INDICATORS settings in real time, based on current market conditions.
+- Define multiple Profit Trailer **Global Settings** to automatically modify any individual lines of the currently active PAIRS/DCA/INDICATORS settings in real-time, based on changing market conditions.
 
 - Define multiple Profit Trailer **Single Market Settings** to automatically modify any coin-specific settings in real-time, based on each coin's individual behavior.  
 
