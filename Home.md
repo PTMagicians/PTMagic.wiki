@@ -36,7 +36,7 @@ PTMagic has been thoroughly reviewed and examined, and is [officially approved](
 ---
 
 # Feature Highlights:
-- Define multiple Profit Trailer **Global Settings** to automatically modify any part of the currently active PAIRS/DCA/INDICATORS settings in real-time, based on current market trends.  For example, change which buy and sell indicators are used to develop completely different trading strategies for different types of markets.  When conditions are sub-optimal, have Profit Trailer risk less capital on initial purchases, use more conservative buy/sell and DCA settings, and reduce the total number of positions allowed.
+- Define multiple **Global Settings** to automatically modify any part of Profit Trailer's currently active PAIRS/DCA/INDICATORS settings based on changing market trends.  For example, PT Magic can change which buy and sell indicators are active, allowing you to develop completely different trading strategies for different types of markets.  When conditions are sub-optimal, have Profit Trailer risk less capital on initial purchases, use more conservative buy/sell and DCA settings, and reduce the total number of positions allowed.
 
 - Define multiple Profit Trailer **Single Market Settings** to automatically modify any coin-specific settings in real-time, based on each coin's individual behavior.  Use flat values, or "stack" single coin settings on top of your changing global settings using offset percentages, for a more versatile approach.
 
