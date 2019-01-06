@@ -10,7 +10,7 @@ PTMagic is the most complete, third-party add-on for the crypto-currency trading
 - It has a fully developed GUI that allows you to view details about the status of PTMagic and Profit Trailer, including details about your current holdings, sales history, potential results of current DCA settings, and more
 
 
-## Approved Profit Trailer Add-On
+## Profit Trailer Approved 
 PTMagic has been thoroughly reviewed and examined, and is [officially approved](https://wiki.profittrailer.com/doku.php?id=third_party_resources) by the Profit Trailer team for use with their product.
 
 ![Imgur](https://i.imgur.com/ftdu5pR.png)
