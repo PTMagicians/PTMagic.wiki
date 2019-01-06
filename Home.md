@@ -2,16 +2,16 @@
 ![](https://i.imgur.com/7bmfIZQ.jpg)
 ***
 # What is PTMagic?
-PTMagic is the most complete third-party add-on for the crypto-currency trading bot, [Profit Trailer](https://profittrailer.com/).  It was originally created in February 2018 by Christian Kühl (Legedric), and followed a robust development cycle based on significant user feedback and suggestions for new features.  From the beginning it was conceived as a **free tool** that anyone could use to take control, and maximize the hidden potential of Profit Trailer.
+PTMagic is the most complete third-party add-on for the crypto-currency trading bot, [Profit Trailer](https://profittrailer.com/).  It was originally created in February 2018 by Christian Kühl (Legedric), and followed a robust development cycle based on significant user feedback and suggestions for new features.  From the beginning it was conceived as a **free tool** that anyone could use to maximize the hidden potential of Profit Trailer.
 
 ## Purpose: 
-- It will automatically update any of Profit Trailer's strategies and settings based on the changing trends of the over-all market
+- It can automatically update any of Profit Trailer's strategies and settings based on the changing trends of the entire market
 - It can automatically adjust coin-specific settings based on their individual performance, allowing you to protect yourself from poorly performing coins, or take advantage of coins that are performing well
-- It has a fully developed GUI that allows you to view details about the status of PTMagic and Profit Trailer, including details about your current holdings, sales history, potential results of current DCA settings, and more
+- It has a fully developed GUI that allows you to manage your settings, and view details about the status of PTMagic and Profit Trailer — including details about your current holdings, sales history, potential results of current DCA settings, and the current market trends
 
 
 ## [Profit Trailer](https://profittrailer.com/) Approved 
-PTMagic has been thoroughly reviewed and examined, and is [officially approved](https://wiki.profittrailer.com/doku.php?id=third_party_resources) by the Profit Trailer team for use with their product.
+PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, and is [officially approved](https://wiki.profittrailer.com/doku.php?id=third_party_resources) for use with their product.
 
 ![Official Add-on](https://i.imgur.com/ftdu5pR.png)
 
