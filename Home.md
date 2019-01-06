@@ -5,9 +5,9 @@
 PTMagic is the most complete, all-in-one addon for the crypto-currency trading bot, [Profit Trailer](http://www.profittrailer.com).  It was originally created in February 2018 by Christian Kühl (Legedric), and followed a robust development cycle based on significant user feedback and suggestions.  From the beginning it was conceived as a **free tool** that anyone could use to maximize the hidden potential of Profit Trailer.
 
 ## Purpose: 
-- It can automatically update any of Profit Trailer's strategies and settings, based on changing trends in the over-all market that you define
-- It automatically adjusts coin-specific settings based on their individual performance, allowing you to protect yourself from poorly performing coins, take advantage of coins that are performing well, or anything else you can imagine doing with PT's coin-specific settings
-- It has a fully developed GUI that allows you to view details about the status of Profit Trailer, including details about your current holdings, your sales history, the potential results of your current DCA settings, and more
+- It will automatically update any of Profit Trailer's strategies and settings, based on changing trends in the over-all market
+- It will automatically adjust coin-specific settings based on their individual performance, allowing you to protect yourself from poorly performing coins, or take advantage of coins that are performing well
+- It has a fully developed GUI that allows you to view details about the status of PTMagic and Profit Trailer, including details about your current holdings, sales history, potential results of current DCA settings, and more
 
 
 ## Approved PT Add-On
@@ -36,7 +36,7 @@ PTMagic has been thoroughly reviewed and examined, and is [officially approved](
 ---
 
 # Feature Highlights:
-- Define multiple Profit Trailer **Global Settings** to automatically modify any part of the currently active PAIRS/DCA/INDICATORS settings in real-time, based on over-all market conditions.  For example, change which buy and sell indicators are used, to develop completely different trading strategies for different types of markets.  Or when conditions are sub-optimal, have Profit Trailer risk less capital on initial purchases, use more conservative DCA settings, and reduce the total number of positions allowed.
+- Define multiple Profit Trailer **Global Settings** to automatically modify any part of the currently active PAIRS/DCA/INDICATORS settings in real-time, based on current market trends.  For example, change which buy and sell indicators are used to develop completely different trading strategies for different types of markets.  When conditions are sub-optimal, have Profit Trailer risk less capital on initial purchases, use more conservative buy/sell and DCA settings, and reduce the total number of positions allowed.
 
 - Define multiple Profit Trailer **Single Market Settings** to automatically modify any coin-specific settings in real-time, based on each coin's individual behavior.  Use flat values, or "stack" single coin settings on top of your changing global settings using offset percentages, for a more versatile approach.
 
