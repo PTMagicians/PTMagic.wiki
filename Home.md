@@ -36,15 +36,15 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 ---
 
 # Feature Highlights:
-- Define multiple **Global Settings** to automatically modify any part of Profit Trailer's currently active PAIRS/DCA/INDICATORS settings based on changing market trends.  For example, PT Magic can change which buy and sell indicators are active, allowing you to develop completely different trading strategies for different types of markets.
+- Define multiple **Global Settings** to automatically modify any part of Profit Trailer's currently active PAIRS/DCA/INDICATORS settings based on changing market trends.  For example, PT Magic can change which buy and sell indicators are used, allowing you to develop completely different trading strategies for different types of markets.
 
 - Use PT Magic to adjust your money management and risk management settings based on changing market conditions.  Raise or lower initial purchase costs, use more conservative or aggressive buy/sell/DCA settings, or adjust the total number of pairs allowed.
 
-- Define multiple Profit Trailer **Single Market Settings** to automatically modify any coin-specific settings in real-time, based on each coin's individual behavior.  Use flat values, or "stack" single coin settings on top of your changing global settings using offset percentages, for a more versatile approach.
+- Define multiple Profit Trailer **Single Market Settings** to automatically modify any coin-specific settings, based on each coin's individual behavior.  Use flat values, or "stack" single coin settings on top of your changing global settings using offset percentages, for a more versatile approach.
 
 - Combine **Global Settings** and **Single Market Settings** to create a robust and dynamic trading strategy which ensures more protection, versatility, and profitability than any single strategy can provide -- without constant supervision and intervention!
 
-- **Watch what your bot is thinking in real time** with a detailed interface that displays the buy strategy status for coins in your possible buy list, as well as the DCA buy strategy status and sell strategy status for the coins you currently hold.
+- **Watch what your bot is thinking in real time** with a compact interface that displays the buy strategy status for coins in your possible buy list, as well as the DCA buy strategy and and sell strategy status for the coins you currently hold.
 
 - See a live representation of **current market conditions**, as well as the live trends for every coin on your exchange.
 
