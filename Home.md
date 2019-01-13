@@ -107,7 +107,7 @@ We are always looking for help trouble-shooting, improving the code, adding new 
 
 
 ### Donations:
-Donations are NOT required.  But if you find PTMagic useful, you are welcome to express your thanks to our small team of developers with a small tip!<br>
+Donations are NEVER required.  But if you find PTMagic useful you are welcome to express your thanks to our small team with a small tip!<br>
 - **BTC:** 17ETfMkWFoKnzbA5LP9gyLZdaVWJJwJFmw<br>
 - **ETH:**  0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023<br>
 - **TUSD:** 0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023<br>
