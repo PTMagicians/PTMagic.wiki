@@ -2,19 +2,21 @@
 ![](https://i.imgur.com/7bmfIZQ.jpg)
 ***
 # What is PTMagic?
-PTMagic is the most complete third-party add-on for the crypto-currency trading bot, [Profit Trailer](https://profittrailer.com/).  It was originally created in February 2018 by Christian Kühl (Legedric), and followed a robust development cycle based on significant user feedback and suggestions for new features.  From the beginning it was conceived as a **free tool** that anyone could use to maximize the hidden potential of Profit Trailer.
+PTMagic is the most complete third-party add-on for the crypto-currency trading bot **[Profit Trailer](https://profittrailer.com/)**.  It was originally created in February 2018 by Christian Kühl (Legedric), and followed a robust development cycle based on significant user feedback and suggestions for new features.  From the beginning it was conceived as a **free tool** that anyone could use to maximize the hidden potential of Profit Trailer.
 
-## Purpose: 
+## Purpose 
 - It can automatically update any of Profit Trailer's strategies and settings based on the changing trends of the entire market
 - It can automatically adjust coin-specific settings based on their individual performance, allowing you to protect yourself from poorly performing coins, or take advantage of coins that are performing well
 - It has a fully developed GUI that allows you to manage your settings, and view details about the status of PTMagic and Profit Trailer — including details about your current holdings, sales history, potential results of current DCA settings, and the current market trends
 
 
-## [Profit Trailer](https://profittrailer.com/) Approved 
+## Profit TrailerApproved 
 PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, and is [officially approved](https://wiki.profittrailer.com/doku.php?id=third_party_resources) for use with their product.
 
 ![Official Add-on](https://i.imgur.com/ftdu5pR.png)
 
+## Donations 
+- **PTMagic is completely free, and always will be!**  However, we do have a few developers working hard to add new features, and keep it functioning with the latest versions of Profit Trailer.  You are always welcome to throw them a small tip so they can buy themselves a coffee or a beer to help them get through those late nights of staring at code!  **[Go here](https://github.com/PTMagicians/PTMagic/wiki/Home/_edit#donations-1)** to make a donation.
 
 ---
 
@@ -101,6 +103,14 @@ After the original creator of PTMagic went MIA, those of us committed to continu
 We are always looking for help trouble-shooting, improving the code, adding new features, discussing ideas, and generally making PTMagic the best product we can!  
 - If you have a great idea for a new feature, or even just a simple change to make something more convenient, please post a [new issue](https://github.com/PTMagicians/PT-Magic/issues)!
 - If you have experience coding, please read our [CONTRIBUTING.md](https://github.com/PTMagicians/PT-Magic/blob/master/CONTRIBUTING.md) and start working on your first pull request.
+
+
+### Donations:
+Donations are NOT required.  But if you find PTMagic useful, you are welcome to express your thanks to our small team of developers with a small tip!<br>
+**BTC:** 17ETfMkWFoKnzbA5LP9gyLZdaVWJJwJFmw<br>
+**ETH:**  0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023<br>
+**TUSD:** 0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023<br>
+**ZEC:** t1eW7nd4KwLpKkZCr9rhJMoT79junmhQHUJ
 
 ---
 
