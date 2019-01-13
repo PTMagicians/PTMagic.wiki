@@ -17,7 +17,7 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 
 ## Donations 
 **PTMagic is completely free, and always will be!**  
-- However, we do have a few developers working hard to add new features, and keep PTM functioning with the latest versions of Profit Trailer.  You are always welcome to throw them a small tip so they can buy themselves a coffee or a beer to help them get through those late nights of staring at code!  **[Go here](https://github.com/PTMagicians/PTMagic/wiki/Home/_edit#donations-1)** to make a donation.
+- However, we do have a few developers working hard to add new features, and keep PTM functioning with the latest versions of Profit Trailer.  You are always welcome to throw them a small tip so they can buy themselves a coffee or a beer to help them get through those late nights of staring at code!  **[Go here](https://github.com/PTMagicians/PTMagic/wiki#donations-1)** to make a donation.
 
 ---
 
@@ -108,10 +108,10 @@ We are always looking for help trouble-shooting, improving the code, adding new 
 
 ### Donations:
 Donations are NOT required.  But if you find PTMagic useful, you are welcome to express your thanks to our small team of developers with a small tip!<br>
-**BTC:** 17ETfMkWFoKnzbA5LP9gyLZdaVWJJwJFmw<br>
-**ETH:**  0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023<br>
-**TUSD:** 0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023<br>
-**ZEC:** t1eW7nd4KwLpKkZCr9rhJMoT79junmhQHUJ
+- **BTC:** 17ETfMkWFoKnzbA5LP9gyLZdaVWJJwJFmw<br>
+- **ETH:**  0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023<br>
+- **TUSD:** 0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023<br>
+- **ZEC:** t1eW7nd4KwLpKkZCr9rhJMoT79junmhQHUJ
 
 ---
 
