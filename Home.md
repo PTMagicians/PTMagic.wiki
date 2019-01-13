@@ -108,10 +108,10 @@ We are always looking for help trouble-shooting, improving the code, adding new 
 
 ### Donations:
 Donations are NEVER required.  But if you find PTMagic useful you are welcome to express your thanks to our team with a small tip!<br>
-- **BTC:** 17ETfMkWFoKnzbA5LP9gyLZdaVWJJwJFmw<br>
-- **ETH:**  0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023<br>
-- **TUSD:** 0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023<br>
-- **ZEC:** t1eW7nd4KwLpKkZCr9rhJMoT79junmhQHUJ
+- **BTC:** &nbsp; 17ETfMkWFoKnzbA5LP9gyLZdaVWJJwJFmw<br>
+- **ETH:** &nbsp; 0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023<br>
+- **TUSD:** &nbsp; 0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023<br>
+- **ZEC:** &nbsp; t1eW7nd4KwLpKkZCr9rhJMoT79junmhQHUJ
 
 ---
 
