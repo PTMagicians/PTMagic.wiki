@@ -17,7 +17,7 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 
 ## Donations 
 **PTMagic is completely free, and always will be!**  
-- However, we do have a few developers working hard to add new features, and keep it functioning with the latest versions of Profit Trailer.  You are always welcome to throw them a small tip so they can buy themselves a coffee or a beer to help them get through those late nights of staring at code!  **[Go here](https://github.com/PTMagicians/PTMagic/wiki/Home/_edit#donations-1)** to make a donation.
+- However, we do have a few developers working hard to add new features, and keep PTM functioning with the latest versions of Profit Trailer.  You are always welcome to throw them a small tip so they can buy themselves a coffee or a beer to help them get through those late nights of staring at code!  **[Go here](https://github.com/PTMagicians/PTMagic/wiki/Home/_edit#donations-1)** to make a donation.
 
 ---
 
