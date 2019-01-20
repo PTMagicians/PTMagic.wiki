@@ -72,7 +72,13 @@ Number of minutes to wait before switching the global settings after they have b
 `Expected values: Integer`
 
 ### CoinMarketCapAPIKey
-If you wish to use CoinMarketCap market data, you will need to enter your CoinMarketCap account API here. (see [2.0.5 Patch details](https://github.com/PTMagicians/PTMagic/releases/tag/2.0.5)) for more information.
+If you wish to use CoinMarketCap market data, you will need to enter your CoinMarketCap account API here. (see [2.0.5 Patch details](https://github.com/PTMagicians/PTMagic/releases/tag/2.0.5)) for more information.  Required.
+
+`Default: ""`  
+`Expected values: String`
+
+### TvStudyA
+You can add up to four indicators to show by default on the TradingView widget (A, B, C, and D).  Available STUDIES can be found at [https://www.tradingview.com/wiki/Widget:TradingView_Widget](https://www.tradingview.com/wiki/Widget:TradingView_Widget). Not required.
 
 `Default: ""`  
 `Expected values: String`
