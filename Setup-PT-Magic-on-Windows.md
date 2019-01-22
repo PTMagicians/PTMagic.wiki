@@ -5,7 +5,7 @@
 
 2. **Download** ".NET Core 2.1 Runtime (v2.1.0)" here:
 
-   https://www.microsoft.com/net/download/windows  
+   https://dotnet.microsoft.com/download/dotnet-core/2.1
 
 3. **Start BOTH setups** and follow the instructions   
 
