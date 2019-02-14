@@ -2,11 +2,13 @@
 
 - **Important**: Do not delete the files or folders in your already existing **PT Magic** installation before copying the update files in the steps listed below. Otherwise your settings are lost and you have to replace them with default ones or create new settings.  
 
+- To prevent accidentally over-writing your settings, the following files are **never** included in the main folder of the release: **settings.analyzer.json, settings.general.json, settings.secure.json, appsettings.json (Monitor)** and the entire **_presets** folder.
+
 - Updates of PT Magic usually **do not require any settings changes!**   If so, they will be highlighted in the release notes.
 
 ### Update Instructions:
 
-1. **Backup** your current installation of PTMagic in case of an unforseen problems.
+1. Always **Backup** your current installation of PTMagic in case of an unforeseen problems.
 
 2. **Download** latest release (ZIP) of PT Magic:
 
