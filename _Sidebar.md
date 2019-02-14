@@ -29,4 +29,4 @@
 - [Off Triggers (SMS Only)](https://github.com/PTMagicians/PT-Magic/wiki/Off-Triggers-(SMS-only))
 - [DCA Calculator](https://github.com/PTMagicians/PT-Magic/wiki/DCA-Calculator)
 - [Sales Analyzer](https://github.com/PTMagicians/PT-Magic/wiki/Sales-Analyzer)
-- [Reset PT Data](https://github.com/PTMagicians/PT-Magic/wiki/Reset-PT-Magic-Exchange-Data)
+- [Reset PTM Data](https://github.com/PTMagicians/PT-Magic/wiki/Reset-PT-Magic-Data)
