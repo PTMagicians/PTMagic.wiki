@@ -77,10 +77,14 @@ If you wish to use CoinMarketCap market data, you will need to enter your CoinMa
 `Default: ""`  
 `Expected values: String`
 
- "": "mybtcbot"
-
 ### ProfitTrailerServerAPIToken
-You must assign a server API token in the file **application.properties** in your Profit Trailer folder for PTMagic to gain access PT's data. Any custom string will work (e.g., server.api_token=mybtcbot).  Assign the same value to this setting.
+You must assign a server API token in the file **application.properties** in your Profit Trailer folder for PTMagic to gain access PT's data. Any custom string will work (e.g., server.api_token=mybtcbot).  Assign the same value to this setting.  Required.
+
+`Default: ""`  
+`Expected values: String`
+
+### FreeCurrencyConverterAPIKey
+If you wish to us a non-USD currnecy for "MainFiatCurrency" the you need to create an API key at https://free.currencyconverterapi.com/free-api-key and enter it here.  Required.
 
 `Default: ""`  
 `Expected values: String`
