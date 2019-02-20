@@ -24,7 +24,7 @@ Starting with version 2.1.0, you need to add an API token to settings.general.js
 
 ### Unhandled Exception:  System.NullRefeerenceException
 
-Your settings.general.json file is likely missing a necessary setting in the "Application" section, or a comma is missing after one of your settings.  Check the relase notes for any recent releases that you might have skipped since you last updated PTMagic, for any REQUIRED settings changes.
+Your settings.general.json file is likely missing a necessary setting in the "Application" section, or a comma is missing after one of your settings.  Check the release notes for any recent releases that you might have skipped since you last updated PTMagic, for any REQUIRED settings changes.
 
 ### Ticker update failed! - PTMagic Monitor failed to update data.
 
