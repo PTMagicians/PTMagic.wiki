@@ -111,7 +111,6 @@ Donations are NEVER required.  But if you find PTMagic useful you are welcome to
 - **BTC:** &nbsp; 17ETfMkWFoKnzbA5LP9gyLZdaVWJJwJFmw<br>
 - **ETH:** &nbsp; 0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023<br>
 - **TUSD:** &nbsp; 0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023<br>
-- **ZEC:** &nbsp; t1eW7nd4KwLpKkZCr9rhJMoT79junmhQHUJ
 
 ---
 
