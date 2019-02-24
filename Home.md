@@ -110,6 +110,7 @@ Donations are NEVER required.  But if you find PTMagic useful you are welcome to
 - **tippin.me:** &nbsp; [https://tippin.me/@PTMagicians](https://tippin.me/@PTMagicians)
 - **BTC:** &nbsp; 17ETfMkWFoKnzbA5LP9gyLZdaVWJJwJFmw<br>
 - **ETH:** &nbsp; 0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023<br>
+- **LTC:** &nbsp; LPiH6P4vvx1eAjtth9854A89gVEWWtEWDS<br>
 - **TUSD:** &nbsp; 0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023<br>
 
 ---
