@@ -89,6 +89,22 @@ Please do not run PTMagic at the same time you are running PT Feeder. Both tools
 
 ---
 
+# Contribute
+### Want to become a contributor?
+We are always looking for help trouble-shooting, improving the code, adding new features, discussing ideas, and generally making PTMagic the best product we can!  
+- If you have a great idea for a new feature, or even just a simple change to make something more convenient, please post a [new issue](https://github.com/PTMagicians/PT-Magic/issues)!
+- If you have experience coding, please read our [CONTRIBUTING.md](https://github.com/PTMagicians/PT-Magic/blob/master/CONTRIBUTING.md) and start working on your first pull request.
+
+### Donations:
+Donations are NEVER required.  But if you find PTMagic useful you are welcome to express your thanks to our team with a small tip!<br>
+- **tippin.me:** &nbsp; [https://tippin.me/@PTMagicians](https://tippin.me/@PTMagicians)
+- **BTC:** &nbsp; 17ETfMkWFoKnzbA5LP9gyLZdaVWJJwJFmw<br>
+- **ETH:** &nbsp; 0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023<br>
+- **LTC:** &nbsp; LPiH6P4vvx1eAjtth9854A89gVEWWtEWDS<br>
+- **USDT:** &nbsp; 0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023<br>
+
+---
+
 # License
 ![Creative Commons Attribution-NonCommercial 4.0 International License](https://i.creativecommons.org/l/by-nc/4.0/88x31.png)  
 This work is licensed under a [Creative Commons Attribution-NonCommercial 4.0 International License](http://creativecommons.org/licenses/by-nc/4.0/).
@@ -98,20 +114,6 @@ Because we can. Yes, it is as simple as that. Well... and because we have fun de
 
 ### Why are there two repositories for this project?
 After the original creator of PTMagic went MIA, those of us committed to continuing the project cloned the repository in December 2018 in order to more easily access, administer, and further develop and update it to keep it functioning with the latest versions of Profit Trailer.  The original repository still contains a history of older issues and enhancement requests for future reference, however it is no longer being updated.
-
-### Want to become a contributor?
-We are always looking for help trouble-shooting, improving the code, adding new features, discussing ideas, and generally making PTMagic the best product we can!  
-- If you have a great idea for a new feature, or even just a simple change to make something more convenient, please post a [new issue](https://github.com/PTMagicians/PT-Magic/issues)!
-- If you have experience coding, please read our [CONTRIBUTING.md](https://github.com/PTMagicians/PT-Magic/blob/master/CONTRIBUTING.md) and start working on your first pull request.
-
-
-### Donations:
-Donations are NEVER required.  But if you find PTMagic useful you are welcome to express your thanks to our team with a small tip!<br>
-- **tippin.me:** &nbsp; [https://tippin.me/@PTMagicians](https://tippin.me/@PTMagicians)
-- **BTC:** &nbsp; 17ETfMkWFoKnzbA5LP9gyLZdaVWJJwJFmw<br>
-- **ETH:** &nbsp; 0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023<br>
-- **LTC:** &nbsp; LPiH6P4vvx1eAjtth9854A89gVEWWtEWDS<br>
-- **USDT:** &nbsp; 0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023<br>
 
 ---
 
