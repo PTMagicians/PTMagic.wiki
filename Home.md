@@ -96,7 +96,7 @@ We are always looking for help trouble-shooting, improving the code, adding new 
 - If you have experience coding, please read our [CONTRIBUTING.md](https://github.com/PTMagicians/PT-Magic/blob/master/CONTRIBUTING.md) and start working on your first pull request.
 
 ### Donations:
-Donations are NEVER required.  But if you find PTMagic useful you are welcome to express your thanks to our team with a small tip!<br>
+If you find PTMagic useful, you are welcome to express your appreciation with any of the following addresses.  All donations are collected into a single wallet, and shared with the development team.<br>
 - **tippin.me:** &nbsp; [https://tippin.me/@PTMagicians](https://tippin.me/@PTMagicians)
 - **BTC:** &nbsp; 17ETfMkWFoKnzbA5LP9gyLZdaVWJJwJFmw<br>
 - **ETH:** &nbsp; 0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023<br>
