@@ -52,18 +52,18 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 ### What exchanges are supported?
 - PTMagic currently works on **Bittrex**, **Binance** and **Poloniex**.
 
-### How much does it cost?
-- PTMagic will always be __FREE!__  However, [donations](https://github.com/PTMagicians/PTMagic/wiki/Contribute) are always welcome!
+### How does it work?
+- Here is a [short overview](https://github.com/PTMagicians/PT-Magic/wiki/How-it-works)
 
 ### What does it look like?
 - Have a look at some [screenshots](https://github.com/PTMagicians/PT-Magic/wiki/Screenshots) 
 
+### How much does it cost?
+- PTMagic will always be __FREE!__  However, [donations](https://github.com/PTMagicians/PTMagic/wiki/Contribute) are always welcome!
+
 ---
 
 # Get Started
-
-### How does it work?
-- Here is a [short overview](https://github.com/PTMagicians/PT-Magic/wiki/How-it-works)
 
 ### How do I set it up?
 
