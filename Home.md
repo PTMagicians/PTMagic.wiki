@@ -20,9 +20,9 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 
 ---
 
-# Requirements
+# Details
 
-### Software
+### Software Requirements
 - [Profit Trailer](http://www.profittrailer.com)
 - Windows, Linux, or MacOS
 
@@ -73,8 +73,9 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 
 - MacOS Setup [Start here](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-MacOS)
 
-#### Important!
-Please do not run PTMagic at the same time you are running PT Feeder. Both tools write to Profit Trailer's settings files, which could lead to unintended side effects.
+### Chat
+
+- If you have more questions about what PTMagic does, join our Discord server and chat with other users.
 
 ---
 
