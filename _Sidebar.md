@@ -10,11 +10,6 @@
 - [Setup Guide](https://github.com/PTMagicians/PT-Magic/wiki/Setup-Guide)
 - [FAQ / Tips / Additional Guides](https://github.com/PTMagicians/PT-Magic/wiki/FAQ-and-Tips)
 
-### Troubleshooting
-- [Post Install Checklist](https://github.com/PTMagicians/PT-Magic/wiki/Post-Install-Checklist)
-- [Common Errors](https://github.com/PTMagicians/PT-Magic/wiki/Common-Errors)
-- [Support](https://github.com/PTMagicians/PT-Magic/wiki/Support)
-
 ### Settings
 - [settings.general](https://github.com/PTMagicians/PT-Magic/wiki/settings.general)
 - [settings.analyzer](https://github.com/PTMagicians/PT-Magic/wiki/settings.analyzer)
@@ -31,3 +26,8 @@
 - [DCA Calculator](https://github.com/PTMagicians/PT-Magic/wiki/DCA-Calculator)
 - [Sales Analyzer](https://github.com/PTMagicians/PT-Magic/wiki/Sales-Analyzer)
 - [Reset PTM Data](https://github.com/PTMagicians/PT-Magic/wiki/Reset-PT-Magic-Data)
+
+### Troubleshooting
+- [Post Install Checklist](https://github.com/PTMagicians/PT-Magic/wiki/Post-Install-Checklist)
+- [Common Errors](https://github.com/PTMagicians/PT-Magic/wiki/Common-Errors)
+- [Support](https://github.com/PTMagicians/PT-Magic/wiki/Support)
