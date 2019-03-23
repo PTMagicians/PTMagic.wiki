@@ -73,7 +73,7 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 
 - MacOS Setup [Start here](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-MacOS)
 
-### Chat
+### More Questions?
 
 - To chat with other users about PTM and learn more, visit our [Discord server](https://discord.gg/KYmHMfk).
 
