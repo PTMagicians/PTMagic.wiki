@@ -86,22 +86,6 @@ Please do not run PTMagic at the same time you are running PT Feeder. Both tools
 
 ---
 
-# Contribute
-### Want to become a contributor?
-We are always looking for help trouble-shooting, improving the code, adding new features, discussing ideas, and generally making PTMagic the best product we can!  
-- If you have a great idea for a new feature, or even just a simple change to make something more convenient, please post a [new issue](https://github.com/PTMagicians/PT-Magic/issues)!
-- If you have experience coding, please read our [CONTRIBUTING.md](https://github.com/PTMagicians/PT-Magic/blob/master/CONTRIBUTING.md) and start working on your first pull request.
-
-### Donations:
-If you find PTMagic useful, you are welcome to express your appreciation with any of the following addresses.  All donations are collected into a single wallet, and shared with the development team.<br>
-- **tippin.me:** &nbsp; [https://tippin.me/@PTMagicians](https://tippin.me/@PTMagicians)
-- **BTC:** &nbsp; 17ETfMkWFoKnzbA5LP9gyLZdaVWJJwJFmw<br>
-- **ETH:** &nbsp; 0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023<br>
-- **LTC:** &nbsp; LPiH6P4vvx1eAjtth9854A89gVEWWtEWDS<br>
-- **USDT:** &nbsp; 0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023<br>
-
----
-
 # License
 ![Creative Commons Attribution-NonCommercial 4.0 International License](https://i.creativecommons.org/l/by-nc/4.0/88x31.png)  
 This work is licensed under a [Creative Commons Attribution-NonCommercial 4.0 International License](http://creativecommons.org/licenses/by-nc/4.0/).
