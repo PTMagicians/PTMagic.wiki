@@ -1,7 +1,7 @@
 
 ## Volunteer
-We are always looking for help trouble-shooting, improving the code, adding new features, discussing ideas, and generally making PTMagic the best product we can!  
-- If you wish to volunteer on the discord server, and help us answer user questions, and test new releases, please contact on of our Volunteers on our [Discord server](https://discord.gg/KYmHMfk).
+We are always looking for people willing to help us discuss new features,  trouble-shoot problems, develop new code,  and generally make PTMagic the best product we can! 
+- If you wish to volunteer on the discord server, and **help us answer user questions** and test new releases, please contact on of our Volunteers on our [Discord server](https://discord.gg/KYmHMfk).
 - If you have a great idea for a new feature, or even just a simple change to make something more convenient, please post a [new issue](https://github.com/PTMagicians/PT-Magic/issues)!
 - If you have experience coding, please read our [CONTRIBUTING.md](https://github.com/PTMagicians/PT-Magic/blob/master/CONTRIBUTING.md) check the current issues, and start working on your first pull request.
 
