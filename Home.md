@@ -20,23 +20,6 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 
 ---
 
-# Details
-
-### Software Requirements
-- [Profit Trailer](http://www.profittrailer.com)
-- Windows, Linux, or MacOS
-
-### What exchanges are supported?
-- PT Magic is currently working on **Bittrex**, **Binance** and **Poloniex**.
-
-### How much does it cost?
-- It always has been, and always will be, totally __FREE!__
-
-### What does it look like?
-- Have a look at some [screenshots](https://github.com/PTMagicians/PT-Magic/wiki/Screenshots) 
-
----
-
 # Feature Highlights:
 - Define multiple **Global Settings** to automatically modify any part of Profit Trailer's currently active PAIRS/DCA/INDICATORS settings based on changing market trends.  For example, PT Magic can change which buy and sell indicators are used, allowing you to develop completely different trading strategies for different types of markets.
 
@@ -60,6 +43,23 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 
 ---
 
+# Details
+
+### Software Requirements
+- [Profit Trailer](http://www.profittrailer.com)
+- Windows, Linux, or MacOS
+
+### What exchanges are supported?
+- PT Magic is currently working on **Bittrex**, **Binance** and **Poloniex**.
+
+### How much does it cost?
+- It always has been, and always will be, totally __FREE!__
+
+### What does it look like?
+- Have a look at some [screenshots](https://github.com/PTMagicians/PT-Magic/wiki/Screenshots) 
+
+---
+
 # Get Started
 
 ### How does it work?
@@ -75,7 +75,7 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 
 ### Chat
 
-- If you have more questions about what PTMagic does, join our Discord server and chat with other users.
+- To chat with other users about PTM and learn more, visit our [Discord server](https://discord.gg/KYmHMfk).
 
 ---
 
