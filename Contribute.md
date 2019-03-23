@@ -2,8 +2,8 @@
 ## Volunteer
 We are always looking for people willing to help us discuss new features,  trouble-shoot problems, develop new code,  and generally make PTMagic the best product we can! 
 - If you want to volunteer your PTMagic expertise and **help us answer user questions**, please contact on of our Volunteers on our [Discord server](https://discord.gg/KYmHMfk).
-- If you have a great idea for a new feature, or even just a simple change to make something more convenient, please post a [new issue](https://github.com/PTMagicians/PT-Magic/issues)!
-- If you have experience coding, please read our [CONTRIBUTING.md](https://github.com/PTMagicians/PT-Magic/blob/master/CONTRIBUTING.md) check the current issues, and start working on your first pull request.
+- If you have a great **idea for a new feature**, or just a simple change to make something more convenient, please post a [new issue](https://github.com/PTMagicians/PT-Magic/issues)!
+- If you have **experience coding C#**, please read our [CONTRIBUTING.md](https://github.com/PTMagicians/PT-Magic/blob/master/CONTRIBUTING.md) check the current issues, and start working on your first pull request.
 
 ## Donations:
 If you find PTMagic useful, you are welcome to express your appreciation with any of the following addresses.  All donations are collected into a single wallet, and shared with the development team.<br>
