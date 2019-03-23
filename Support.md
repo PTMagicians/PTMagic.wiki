@@ -1,12 +1,12 @@
 
 PTMagic is a FREE open-source project.  This means its development and support is done by volunteers.  While we try our best, we encourage all members of the community to help each other with trouble-shooting, and general questions.
 
-# Help
+## Help
 - For general questions and trouble-shooting, visit the official [PTMagic Discord Channel](https://discord.gg/KYmHMfk).  
 - There is a Spanish Telegram community for PT Magic which you may find here: https://t.me/PTMagic  
 - There is a Chinese Telegram community for PT Magic which you may find here: https://t.me/PTMagicCN
 
-# Bugs
+## Bugs
 - If you encounter a bug or have any suggestions for new features, please [create an issue here on github](https://github.com/PTMagicians/PT-Magic/issues) 
 
 
