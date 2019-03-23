@@ -2,6 +2,7 @@
 - [Home](https://github.com/PTMagicians/PT-Magic/wiki)
 - [How it works](https://github.com/PTMagicians/PT-Magic/wiki/How-it-works)
 - [Screenshots](https://github.com/PTMagicians/PT-Magic/wiki/Screenshots)
+- [Contribute](https://github.com/PTMagicians/PT-Magic/wiki/Contribute)
 
 ### Getting Started
 - [Windows](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-Windows)
