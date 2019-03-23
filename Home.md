@@ -78,7 +78,7 @@ Please do not run PTMagic at the same time you are running PT Feeder. Both tools
 
 ---
 
-# Support
+# Help!
 
 - [Post Install Checklist](https://github.com/PTMagicians/PT-Magic/wiki/Post-Install-Checklist)
 - [Common Errors](https://github.com/PTMagicians/PT-Magic/wiki/Common-Errors)
