@@ -16,7 +16,7 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 ![Official Add-on](https://i.imgur.com/ftdu5pR.png)
 
 ## Donations 
-**PTMagic is completely free, and always will be!**  However, we do have a few developers working hard to add new features, and keep PTM working well with the latest updates to Profit Trailer.  You are always welcome to make a donation to show your appreciation!  **[Go here](https://github.com/PTMagicians/PTMagic/Contribute)** to make a donation.
+**PTMagic is completely free, and always will be!**  However, we do have a few developers working hard to add new features, and keep PTM working well with the latest updates to Profit Trailer.  You are always welcome to make a donation to show your appreciation!  **[Go here]https://github.com/PTMagicians/PTMagic/wiki/Contribute** to make a donation.
 
 ---
 
@@ -53,7 +53,7 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 - PTMagic currently works on **Bittrex**, **Binance** and **Poloniex**.
 
 ### How much does it cost?
-- PTMagic will always be __FREE!__  However, [donations](https://github.com/PTMagicians/PTMagic/Contribute) are always welcome!
+- PTMagic will always be __FREE!__  However, [donations](https://github.com/PTMagicians/PTMagic/wiki/Contribute) are always welcome!
 
 ### What does it look like?
 - Have a look at some [screenshots](https://github.com/PTMagicians/PT-Magic/wiki/Screenshots) 
