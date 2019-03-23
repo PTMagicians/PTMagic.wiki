@@ -1,5 +1,5 @@
 
-PTMagic is a FREE open-source project.  This means its development and support is done by volunteers.  While we try our best, we encourage all members of the community to help each other with trouble-shooting, and general questions.
+PTMagic is a FREE open-source project.  This means its development and support is done by volunteers.  While we try our best, we encourage all members of the community to help each other.
 
 ## Help
 - For general questions and trouble-shooting, visit the official [PTMagic Discord Channel](https://discord.gg/KYmHMfk).  
