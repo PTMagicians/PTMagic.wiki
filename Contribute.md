@@ -10,5 +10,5 @@ If you find PTMagic useful, you are welcome to express your appreciation with an
 
 ![QR](https://i.imgur.com/RdtX1ph.jpg)
 
-**BTC:** &nbsp; 17ETfMkWFoKnzbA5LP9gyLZdaVWJJwJFmw &nbsp; &nbsp; &nbsp;  **ETH:** &nbsp; 0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023<br>
-**LTC:** &nbsp; LPiH6P4vvx1eAjtth9854A89gVEWWtEWDS &nbsp; &nbsp; &nbsp; &nbsp;  **USDT:** &nbsp; 0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023 <br><br> **tippin.me: (Lightning)** &nbsp; [https://tippin.me/@PTMagicians](https://tippin.me/@PTMagicians)
+**BTC:** &nbsp; 17ETfMkWFoKnzbA5LP9gyLZdaVWJJwJFmw <br> **ETH:** &nbsp; 0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023<br>
+**LTC:** &nbsp; LPiH6P4vvx1eAjtth9854A89gVEWWtEWDS <br>  **USDT:** &nbsp; 0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023 <br><br> **tippin.me: (Lightning)** &nbsp; [https://tippin.me/@PTMagicians](https://tippin.me/@PTMagicians)
