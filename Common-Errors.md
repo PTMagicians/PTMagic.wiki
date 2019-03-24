@@ -8,10 +8,6 @@ After you have finished the installation of **PT Magic**, started the applicatio
 
 This may be caused by the fact that the **PT Magic** application did not finish its first run yet. This can take up to 10-15 minutes because it collects a lot of data from the exchange for the last 24 hours to build the market trends. The summary file as well as the _data folder is created after that has been completed.
 
-The **PT Magic** window should show messages like that if its finished:
-
-![](https://i.imgur.com/ncJGBwV.png)
-
 ### FATAL - Error loading configuration!
 
 If you setup the **Profit Trailer** path in "settings.general.json" and "Monitor/appsettings.json", make sure you use DOUBLE backslashes in the path. Otherwise you get the follwing error:
