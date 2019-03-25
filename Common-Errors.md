@@ -16,7 +16,7 @@ If you setup the **Profit Trailer** path in "settings.general.json" and "Monitor
 
 ### Loading Properties failed for setting SETTINGNAME
 
-This means you have specified a settings file in your global setting, but PTM cannot find it.  Remember, you MUST at least have one global setting named DEFAULT with all three settings files.  See [this wiki entry for more details].(https://github.com/PTMagicians/PTMagic/wiki/Writing-Properties#1-using-a-preset-file)
+This means you have specified a settings file in one of your global settings, but PTM cannot find it.  Remember, the properties files must be in a folder with the EXACT same name as the global setting, and you MUST at least have one global setting named DEFAULT.  See [this wiki entry for more details].(https://github.com/PTMagicians/PTMagic/wiki/Writing-Properties#1-using-a-preset-file)
 
 ### ERROR AppErrorController - Invalid api_token received - No data returned
 
