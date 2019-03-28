@@ -31,13 +31,13 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 
 - **Watch what your bot is thinking in real time** with a compact interface that displays the buy strategy status for coins in your possible buy list, as well as the DCA buy strategy and and sell strategy status for the coins you currently hold.
 
-- See a live representation of **current market conditions**, as well as the live trends for every coin on your exchange.
+- Access the PTMagic monitor from anywhere, which gives you the following:
 
-- A **complete sales history and analysis** including a list of your best performing coins, as well as dynamic projections for the upcoming year based on past performance.
-
-- A **bag analyzer** showing detailed buy and sell data for coins you currently hold, including an embedded trading view chart for each coin.
-
-- An **automated DCA calculator** that reads your current Profit Trailer settings, and generates a more accurate view of projected DCA costs using actual coin costs and your currently active DCA buy triggers and buy percentages.
+   - A live representation of **current market conditions**, as well as the live trends for every coin on your exchange.  
+   - A **complete sales history and analysis** including a list of your best performing coins, as well as dynamic projections for the upcoming year based on past performance.  
+   - A **bag analyzer** showing detailed buy and sell data for coins you currently hold, including an embedded trading view chart for each coin.  
+   - An **automated DCA calculator** that reads your current Profit Trailer settings, and generates a more accurate view of projected DCA costs using actual coin costs and your currently active DCA buy triggers and buy percentages.  
+   - All of your PTMagic settings and configurations, which can be edited in a simple GUI.
 
 - A complete **[wiki](https://github.com/PTMagicians/PT-Magic/wiki) and [Discord community](https://discord.gg/KYmHMfk)** to help you refine your strategies and understand how to take advantage of the full potential of Profit Trailer using PTMagic.
 
