@@ -34,8 +34,8 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 - Access the PTMagic monitor from anywhere, which gives you the following:
 
    - A live representation of **current market conditions**, as well as the live trends for every coin on your exchange.  
-   - A **complete sales history and analysis** including a list of your best performing coins, as well as dynamic projections for the upcoming year based on past performance.  
-   - A **bag analyzer** showing detailed buy and sell data for coins you currently hold, including an embedded trading view chart for each coin.  
+   - A **complete sales history and analysis** including dynamic projections for the upcoming year based on past performance.  
+   - A **bag analyzer** showing detailed buy and sell data for coins you currently hold, including a customizable trading view chart for each coin.  
    - An **automated DCA calculator** that reads your current Profit Trailer settings, and generates a more accurate view of projected DCA costs using actual coin costs and your currently active DCA buy triggers and buy percentages.  
    - All of your PTMagic settings and configurations, which can be edited in a simple GUI.
 
