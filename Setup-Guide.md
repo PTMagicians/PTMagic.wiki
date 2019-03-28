@@ -9,7 +9,7 @@
 4. **Copy** all files and the folder "Monitor" located in "_default settings (YOUT PT VERSION)/_default settings (YOUR TRADING CURRENCY)" to "PTMagic"  
 _Hint:_ Only copy the files that are meant for your trading currency! Not both folders!
 
-6. **Creat Settings Files** (skip this if you are using PT 1.x)  
+6. **Creat Settings Files**   
 - Create 3 new (empty) files in the folder "_presets/Default" named PAIRS.properties, DCA.properties and INDICATORS.properties
 - Go to your Profit Trailer monitor in your browser
 - Navigate to Config -> PAIRS
