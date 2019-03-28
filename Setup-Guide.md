@@ -6,10 +6,12 @@
 
 3. **Unpack** the ZIP file to a location you want to use for PT Magic
 
-4. **Copy** all files and the folder "Monitor" located in "_default settings (YOUT PT VERSION)/_default settings (YOUR TRADING CURRENCY)" to "PTMagic"  
+4. **Copy** all files and the folder "Monitor" located in "_default settings (YOUR TRADING CURRENCY)" to the folder "PTMagic"  
 _Hint:_ Only copy the files that are meant for your trading currency! Not both folders!
 
-5. **Create Settings Files**   
+5. If you don't have it already, you will want to download a text editor that can parse JSON files.  The settings files you will need to edit will not play well with a normal text editor.  One of the most popular is Note++ which you can [download here](https://notepad-plus-plus.org/).
+
+6. **Create Settings Files**   
 - Go to your Profit Trailer monitor in your browser
 - Navigate to Config -> PAIRS
 - Create a new text file and copy the entire settings text over into the new text file.  Save the file as PAIRS.properties, in the "PTMagic/_presets/Default folder"
