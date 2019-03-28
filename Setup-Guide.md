@@ -52,7 +52,7 @@ When you are finished your PTMagic folder should look like this:
 
     ![](https://i.imgur.com/E0o5GEK.png)
 
-13. Open a web-browser, and **Navigate to your monitor** at http://localhost:8088 if you are on the same machine PTMagic is running on.  You an also navigate to your PTMagic monitor from other machines or your phone -- just enter the IP address of the machine running PTMagic.  Example:  http://123.345.234.235:8088/ 
+13. Open a web-browser, and **Navigate to your monitor** at http://localhost:8088 if you are using the same machine PTMagic is running on.  You can also navigate to your PTMagic monitor from anywhere (even your phone) -- just enter the IP address of the machine running PTMagic.  Example:  http://123.345.234.235:8088/ 
    _Hint:_ You can change the port in your "settings.general.json" file.
 
 14. If something is not working as expected please have a look at our [Post Install Checklist](https://github.com/PTMagicians/PT-Magic/wiki/Post-Install-Checklist) and [FAQ](https://github.com/PTMagicians/PT-Magic/wiki/FAQ-and-Tips).
