@@ -11,7 +11,7 @@ PTMagic is the most complete third-party add-on for the crypto-currency trading 
 
 
 ## Profit TrailerApproved 
-PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, and is [officially approved](https://wiki.profittrailer.com/doku.php?id=third_party_resources) for use with their product.  PTMagic is completely safe to use, since it does not access your exchange or API keys -- it only updates your Profit Trailer buy and sell settings.
+PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, and is [officially approved](https://wiki.profittrailer.com/doku.php?id=third_party_resources) for use with their product.  PTMagic is **completely safe** to use -- it doesn't have access to your exchange account or API keys -- it only updates your Profit Trailer buy and sell settings.
 
 ![Official Add-on](https://i.imgur.com/ftdu5pR.png)
 
