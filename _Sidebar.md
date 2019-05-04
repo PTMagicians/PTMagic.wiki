@@ -5,6 +5,7 @@
 - [Contribute](https://github.com/PTMagicians/PT-Magic/wiki/Contribute)
 
 ### Getting Started
+- [Download](https://github.com/PTMagicians/PTMagic/wiki/Download-PTM)
 - [Windows](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-Windows)
 - [Linux](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-Linux)
 - [MacOS](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-MacOS)
