@@ -1,7 +1,6 @@
 ## Emergency Changes
 If it's an __emergency__ and you need to quickly change a setting for **Profit Trailer** while **PT Magic** is running, you can make the change via Profit Trailer's web-interface (either via the gui, or the advanced mode which allows for editing of the files themselves.)  However, __the change will be over-written the next time PTMagic finishes it's raid.__
 
-## Temporary Changes
 This can actually be a convenient way to make a __temporary change__, that will only last until the next PTMagic raid.  However if you time it wrong, your change may be overwritten only a few seconds after you save it.  Keep an eye on the PTMagic process window and you will know when to make the change.
 
 ## Permanent Changes
