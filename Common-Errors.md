@@ -22,8 +22,7 @@ This means you have specified a settings file in one of your global settings, bu
 
 Starting with version 2.1.0, you need to add an API token to settings.general.json to match the API token in your Profit Trailer settings.  [See 2.1.0 release notes](https://github.com/PTMagicians/PTMagic/releases/tag/2.1.0).
 
-### Unhandled Exception:  System.NullReferenceException
-### Object Reference not set to an instance of an object.
+### Unhandled Exception:  System.NullReferenceException / Object Reference not set to an instance of an object.
 Your settings.general.json file is likely missing a necessary setting in the "Application" section.  Check the release notes for any recent releases that you might have skipped since you last updated PTMagic, for any REQUIRED settings changes.
 
 ### PTMagic has been raiding since (DATE) (TIME). Checking things...
