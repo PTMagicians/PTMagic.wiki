@@ -16,6 +16,7 @@
 - [settings.general](https://github.com/PTMagicians/PT-Magic/wiki/settings.general)
 - [settings.analyzer](https://github.com/PTMagicians/PT-Magic/wiki/settings.analyzer)
 - [Manually Updating Settings](https://github.com/PTMagicians/PT-Magic/wiki/Manually-updating-settings)
+- [Example Settings Archive](https://github.com/PTMagicians/Settings-Archive)
 
 ### Guides
 - [Updating PT Magic](https://github.com/PTMagicians/PT-Magic/wiki/Updating-PT-Magic)
