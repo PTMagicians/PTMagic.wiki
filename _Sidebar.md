@@ -34,4 +34,4 @@
 - [Post Install Checklist](https://github.com/PTMagicians/PT-Magic/wiki/Post-Install-Checklist)
 - [Common Errors](https://github.com/PTMagicians/PT-Magic/wiki/Common-Errors)
 - [Support](https://github.com/PTMagicians/PT-Magic/wiki/Support)
-- [Issues Archive] (https://github.com/Legedric/ptmagic/issues?utf8=%E2%9C%93&q=)
+- [Archived Issues](https://github.com/Legedric/ptmagic/issues?utf8=%E2%9C%93&q=)
