@@ -57,12 +57,14 @@ Trend Currency to build the trend against. If set to "Fiat", the trend will take
 
 #### IgnoredMarkets
 Comma separated list of markets you want to be ignored in this market trend.
+See: [Specifying Coin Pairs](https://github.com/PTMagicians/PTMagic/wiki/FAQ-and-Tips#specifying-coin-pairs)
 
 `Default: Empty`  
 `Expected values: Comma separated list of market pairs (BTC-ETH, BNBBTC etc.)`
 
 #### AllowedMarkets
 Comma separated list of markets you want to be allowed in this market trend.
+See: [Specifying Coin Pairs](https://github.com/PTMagicians/PTMagic/wiki/FAQ-and-Tips#specifying-coin-pairs)
 
 `Default: Empty (Empty = All markets are allowed)`  
 `Expected values: Comma separated list of market pairs (BTC-ETH, BNBBTC etc.)`
