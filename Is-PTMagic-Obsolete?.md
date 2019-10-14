@@ -2,7 +2,7 @@ With the **release of Profit Trailer 2.4**, a few people have expressed the opin
 
 While the addition of the ability to switch between "Bear," "Bull," and "Normal," settings in Profit Trailer is a welcome addition, it can hardly match the **robust abilities of PT Magic**.
 
-**PT Magic** does not simply switch between a few pre-defined settings.
+**PT Magic** does not simply switch between a few pre-defined settings, based on a single market trend.
 
 ## Versatile and Powerful
 
