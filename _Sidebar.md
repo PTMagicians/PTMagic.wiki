@@ -11,7 +11,7 @@
 - [Linux](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-Linux)
 - [MacOS](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-MacOS)
 - [Setup Guide](https://github.com/PTMagicians/PT-Magic/wiki/Setup-Guide)
-- [Tips / Additional Guides](https://github.com/PTMagicians/PT-Magic/wiki/Tips-and-Guides)
+- [Tips / Additional Guides](https://github.com/PTMagicians/PT-Magic/wiki/Tips)
 
 ### Settings
 - [settings.general](https://github.com/PTMagicians/PT-Magic/wiki/settings.general)
