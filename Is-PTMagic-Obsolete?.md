@@ -1,6 +1,6 @@
 With the **release of Profit Trailer 2.4**, a few people have expressed the opinion that third-party tools such as PT Magic are no longer valuable.  This couldn't be further from the truth.
 
-While the addition of the ability to switch between "Bear," "Bull," and "Normal," settings to PT is a welcome addition, it can hardly match the **robust abilities of PT Magic**.
+While the addition of the ability to switch between "Bear," "Bull," and "Normal," settings in Profit Trailer is a welcome addition, it can hardly match the **robust abilities of PT Magic**.
 
 **PT Magic** does much more than simply switch between a few pre-defined settings and strategies.
 
