@@ -16,7 +16,7 @@ There are **no limits to the number of time-frames and market conditions** you c
 
 The real power of PT Magic is its ability to **analyze and define strategies for individual coins**.  Every setting in Profit Trailer that is preceded by DEFAULT_, is a setting which can be used as a coin-specific setting.  Using PT Magic you can create as many **Single Market Settings** as you wish, and apply a complete set of coin-specific settings to a single coin.  
 
-Analyzing the behavior of each individual coin, using **any combination of trends**, you might define settings such as "LongTermDownTrend," "ShortTermUpTrend," "Pumped," or "Tanking," which apply a completely different set of strategies, indicators, and values, to be used when deciding to buy, sell, DCA, or move a coin to pending -- or anything else that can be done with Profit Trailer's coin-specific settings.  Some people have found that switching Global Settings based on overall market trends no longer necessary, and prefer to focus on only using Single Market Settings to analyze trends at the level of individual coins only.
+Analyzing the behavior of each individual coin, using **any combination of trends**, you might define settings such as "LongTermDownTrend," "ShortTermUpTrend," "Pumped," or "Tanking," which apply a completely different set of strategies, indicators, and values, to be used when deciding to buy, sell, DCA, or move a coin to pending -- or anything else that can be done with Profit Trailer's coin-specific settings.  Some people have found that switching Global Settings based on overall market trends is actually unnecessary, and prefer to focus on only using Single Market Settings to analyze trends at the level of individual coins only.
 
 ## Offset Percentages
 
