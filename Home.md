@@ -5,7 +5,7 @@
 PTMagic is the most complete third-party add-on for the crypto-currency trading bot **[Profit Trailer](https://profittrailer.com/)**.  It was originally created by Legedric (Christian Kühl) and TwixRaider, for their own personal use.  They decided to release it free to the public in February 2018, and it followed a robust development cycle based on significant user feedback and suggestions for new features.  From the beginning it was conceived as a **free tool** that anyone could use to maximize the hidden potential of Profit Trailer.
 
 ## Purpose 
-- It can automatically update any of Profit Trailer's strategies and settings based on the changing trends of the entire market
+- It can automatically update any of Profit Trailer's strategies and settings based on the changing trends of the entire market or a single coin
 - It can automatically adjust coin-specific settings based on their individual performance, allowing you to protect yourself from poorly performing coins, or take advantage of coins that are performing well
 - It has a fully developed GUI that allows you to manage your settings, and view details about the status of PTMagic and Profit Trailer — including details about your current holdings, sales history, potential results of current DCA settings, and the current market trends
 
