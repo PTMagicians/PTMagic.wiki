@@ -21,7 +21,7 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 ---
 
 # Feature Highlights:
-- Define multiple **Global Settings** to automatically modify any part of Profit Trailer's currently active PAIRS/DCA/INDICATORS settings based on changing market trends.  For example, PT Magic can change which buy and sell indicators are used, allowing you to develop completely different trading strategies for different types of markets.
+- Define multiple **Global Settings** and **Single Market Settings** to automatically modify any part of Profit Trailer's currently active PAIRS/DCA/INDICATORS settings based on changing market trends.  PT Magic can change **any setting** that is available to Profit Trailer, for all coins or only a single coin.
 
 - Manage an **unlimited** number of market settings.  Profit Trailer 2.4 introduces a new feature to automatically switch between "Bear," "Bull," and "Normal" settings based on a 24 hour trend.  But with PT Magic, there are no limits to the number of market conditions and settings you can specify: e.g., "Tanking," "SuperBear," "IncomingBear," "OutgoingBear," "SidewaysUp," "SidewaysDown," "IncomingBull," "OutgoingBull," "SuperBull," etc.  Using **any combination of trends across any combination of timeframes**, allows your bot to recognize a variety of changing market conditions, so you can create a more robust trading strategy that goes beyond a simplistic "bear" or "bull" mentality. 
 
