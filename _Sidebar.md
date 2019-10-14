@@ -24,7 +24,7 @@
 - [Migrate to PT 2.0](https://github.com/PTMagicians/PT-Magic/wiki/Migrate-PTM-for-PT-2.0)
 - [Editing JSON files](https://github.com/PTMagicians/PT-Magic/wiki/Editing-JSON-files)
 - [Writing Properties](https://github.com/PTMagicians/PT-Magic/wiki/Writing-Properties)
-- [Offset Percentage](https://github.come/PTMagicians/PT-Magic/wiki/Offset Percentages)
+- [Offset Percentage](https://github.come/PTMagicians/PT-Magic/wiki/Offset-Percentages)
 - [MinChange & MaxChange](https://github.com/PTMagicians/PT-Magic/wiki/MinChange-&-MaxChange)
 - [Single Market Settings](https://github.com/PTMagicians/PT-Magic/wiki/Single-Market-Settings)
 - [Off Triggers (SMS Only)](https://github.com/PTMagicians/PT-Magic/wiki/Off-Triggers-(SMS-only))
