@@ -3,6 +3,7 @@
 - [How it works](https://github.com/PTMagicians/PT-Magic/wiki/How-it-works)
 - [Screenshots](https://github.com/PTMagicians/PT-Magic/wiki/Screenshots)
 - [Contribute](https://github.com/PTMagicians/PT-Magic/wiki/Contribute)
+- [PT Magic Obsolete?](https://github.com/PTMagicians/PT-Magic/wiki/Obsolete)
 
 ### Getting Started
 - [Download](https://github.com/PTMagicians/PTMagic/wiki/Download-PTM)
