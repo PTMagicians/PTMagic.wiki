@@ -1,8 +1,8 @@
 With the **release of Profit Trailer 2.4**, a few people have expressed the opinion that tools such as PT Feeder and PT Magic are no longer valuable.  This couldn't be further from the truth.
 
-**PT Magic** does much more than simply switch between a few pre-defined settings and strategies.
-
 While the addition of the ability to switch between "Bear," "Bull," and "Normal," settings to PT is a welcome addition, it can hardly match the **robust abilities of PT Magic**.
+
+**PT Magic** does much more than simply switch between a few pre-defined settings and strategies.
 
 ## Versatile and Powerful
 
