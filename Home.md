@@ -23,20 +23,24 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 # Feature Highlights:
 - Define multiple **Global Settings** to automatically modify any part of Profit Trailer's currently active PAIRS/DCA/INDICATORS settings based on changing market trends.  For example, PT Magic can change which buy and sell indicators are used, allowing you to develop completely different trading strategies for different types of markets.
 
-- Use PT Magic to adjust your money management and risk management settings based on changing market conditions.  Raise or lower initial purchase costs, use more conservative or aggressive buy/sell/DCA settings, or adjust the total number of pairs allowed.
+- Manage an **infinite** number of market settings from a **single location**!  The latest release of PT2.4 has a new feature to automatically switch between "Bear" "Bull" and "Normal" settings.  But with PT Magic, there are no limits to the number of market conditions and settings you can specify.  It also allows you to manage all your settings from a single location, rather than having to maintain and update three different sets of settings when adjusting your settings and strategies.  
 
-- Define multiple Profit Trailer **Single Market Settings** to automatically modify any coin-specific settings, based on each coin's individual behavior.  Use flat values, or "stack" single coin settings on top of your changing global settings using offset percentages, for a more versatile approach.
+- Use PT Magic to adjust your money management and risk management settings based on changing market conditions, as well as individual coin performance.  Dynamically adjust initial purchase costs, the number of pairs allowed, and use more conservative or aggressive strategies as trends change in real-time.
+
+- Define multiple Profit Trailer **Single Market Settings** to automatically modify any coin-specific settings, based on each coin's individual behavior.  This is where PTM really shines!  You can define as many coin-specific setting as you can imagine, for a wide variety of price action.  PTM will monitor and change the settings for every coin on your exchange based on the behaviors you specify.  From minor adjustments to completely different sets of indicator strategies, PTM converts ProfitTrailer from a blunt instrument to a surgical tool which can analyze and alter your strategies for every individual coin.  
+
+- With PTM there is no longer a need to maintain and update "whitelists" or "blacklists" of individual coins.  Your **Single Market Settings** can identify coins you wish to avoid based on long-term price action, and turn on **Sell Only Mode** for those individual coins.
 
 - Combine **Global Settings** and **Single Market Settings** to create a robust and dynamic trading strategy which ensures more protection, versatility, and profitability than any single strategy can provide -- without constant supervision and intervention!
 
-- **Watch what your bot is thinking in real time** with a compact interface that displays the buy strategy status for coins in your possible buy list, as well as the DCA buy strategy and and sell strategy status for the coins you currently hold.
+- **Watch what your bot is thinking in real time** from any device, with a compact interface that displays coins in your possible buy list, and the DCA and sell strategy status for the coins you currently hold.
 
-- Access the PTMagic monitor from anywhere, which gives you the following:
+- Access the PTMagic monitor from anywhere, which also gives you the following:
 
    - A live representation of **current market conditions**, as well as the live trends for every coin on your exchange.  
-   - A **complete sales history and analysis** including dynamic projections for the upcoming year based on past performance.  
+   - A **complete sales history and analysis** including dynamic projections for the upcoming months and year based on past performance.  
    - A **bag analyzer** showing detailed buy and sell data for coins you currently hold, including a customizable trading view chart for each coin.  
-   - An **automated DCA calculator** that reads your current Profit Trailer settings, and generates a more accurate view of projected DCA costs using actual coin costs and your currently active DCA buy triggers and buy percentages.  
+   - An **dynamic DCA calculator** that automatically reads your current Profit Trailer settings, and generates the most accurate view possible of projected DCA costs, based on your currently active DCA buy triggers and buy percentages.  
    - All of your PTMagic settings and configurations, which can be edited in a simple GUI.
 
 - A complete **[wiki](https://github.com/PTMagicians/PT-Magic/wiki) and [Discord community](https://discord.gg/KYmHMfk)** to help you refine your strategies and understand how to take advantage of the full potential of Profit Trailer using PTMagic.
