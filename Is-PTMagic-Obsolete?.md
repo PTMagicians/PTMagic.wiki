@@ -2,7 +2,7 @@ With the **release of Profit Trailer 2.4**, a few people have expressed the opin
 
 While the addition of the ability to switch between "Bear," "Bull," and "Normal," settings in Profit Trailer is a welcome addition, it can hardly match the **robust abilities of PT Magic**.
 
-**PT Magic** does much more than simply switch between a few pre-defined settings and strategies.
+**PT Magic** does not simply switch between a few pre-defined settings.
 
 ## Versatile and Powerful
 
@@ -13,6 +13,16 @@ For example, you can define **any time-frame you choose**: 15-minute, 1-hour, 6-
 ## Coin-Specific Settings
 
 But the real power of PT Magic is its ability to **analyze and define strategies for individual coins**.  Every setting in Profit Trailer that is preceded by DEFAULT_, is a setting which can be used as a coin-specific setting.  Using PT Magic you can create as many **Single Market Settings** as you wish, and apply a complete set of coin-specific settings to a single coin.  Analyzing the behavior each individual coin, using **any combination of trends you choose**, you might define settings such as "LongTermDownTrend," "ShortTermUpTrend," "Pumped," or "Tanking," which apply a completely different set of strategies, indicators, and values, to be used when deciding to buy, sell, DCA, or move a coin to pending -- or anything else that can be done with Profit Trailer's coin-specific settings.  Some people have found that switching Global Settings based on overall market trends no longer necessary, and prefer to focus on only using Single Market Settings to analyze trends at the level of individual coins only.
+
+## Offset Percentages
+
+One of the best ways to adjust Profit Trailer settings based on changing market conditions, is to use PT Magic's OFFSETPERCENT feature.  Rather than writing completely new settings, you can **increase or decrease the values of those settings by percentages**.  For example, you may be using a LOWBB strategy for buys.  During a downtrend, PT Magic triggers your "Bear" setting and reduces your LOWW buy strategy value by 10% from 40, to 30.  Or it might decrease your initial buy value by 50%.  Conversely, during an uptrend you might want to increase this value by 25%, and increase your initial buy, by 25%.  It is possible to use an OFFSETPERCENT with any Profit Trailer setting that uses a numerical value.
+
+This has two advantages.  
+
+First, it means **you don't have to worry about adjusting individual values for every setting** in PT Magic, when tweaking and adjusting your settings.  LOWBB 30 in your sideways settings, LOWBB 10 in your bear settings, LOWBB 50 in your bull settings, LOWBB 0 for any coin in a long-term downtrend, LOWBB 40 for a coin in a long-term uptrend, etc...  This all adds up to a lot of tedious work anytime you are tweaking your strategies.  Instead, you specify and OFFSETPERCENT for all of those settings, and you only have to adjust your base LOWBB value in your settings file, and it will affect every setting.
+
+Secondly, **coin-specific OFFSETPERCENTAGEs stack with your global market OFFSETPERCENTAGEs**.  For example, if you have a global market setting for a bearish market trend that reduces your initial buy amount by 50%, and you have a single market setting for an uptrending coin, that increases the initial buy amount by 25%, then the value is first reduced 50%, and the result is increased 25%.  So, your global setting during a bearish market reduces your initial buy from $100 to $50, but up-trending coins would have an initial buy value of $62.50.  This approach works for every setting you can adjust with PT Magic, and global market trends and coin-specific trends work together to create even **more finely-tuned and responsive settings** for each coin.  All the while, you still **only have to adjust one number, in one place**, to tweak your strategies across all possible settings.
 
 ## No Limits
 
