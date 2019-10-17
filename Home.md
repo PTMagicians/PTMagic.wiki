@@ -96,7 +96,7 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 This work is licensed under a [Creative Commons Attribution-NonCommercial 4.0 International License](http://creativecommons.org/licenses/by-nc/4.0/).
 
 ### Why are you doing all this for free?
-Because we can. Yes, it is as simple as that. Well... and because we have fun developing software.  
+Because we can. Yes, it is as simple as that. Well... and because we have fun developing software.  However, [donations are always welcome](https://github.com/PTMagicians/PTMagic/wiki/Contribute)! 
 
 ### Why are there two repositories for this project?
 After the original creator of PTMagic went MIA, those of us committed to continuing the project cloned the repository in December 2018 in order to more easily access, administer, and further develop and update it to keep it functioning with the latest versions of Profit Trailer.  The original repository still contains a history of older issues and enhancement requests for future reference, however it is no longer being updated.
