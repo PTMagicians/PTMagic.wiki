@@ -39,7 +39,7 @@ You can find more information about this error by using the url:  http://localho
 
 ### Ticker update failed! - PTMagic Monitor failed to update data.
 
-This is often caused by an incorrect *TimezoneOffset* in settings.general.json    
+This is often caused by an incorrect setting in settings.general.json    
 See:  [settings.general.json](https://github.com/PTMagicians/PTMagic/wiki/settings.general#timezoneoffset)
 
 ### Missing DLL(s) on older windows versions
