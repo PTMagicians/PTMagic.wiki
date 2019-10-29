@@ -54,7 +54,7 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 - Windows, Linux, or MacOS
 
 ### What exchanges are supported?
-- PTMagic currently works on **Bittrex**, **Binance** and **Poloniex**.
+- PTMagic currently works on **Bittrex**, **Binance**, **BinanceUS**, and **Poloniex**.
 
 ### How does it work?
 - Here is a [short overview](https://github.com/PTMagicians/PT-Magic/wiki/How-it-works)
