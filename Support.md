@@ -7,7 +7,7 @@ PTMagic is a FREE open-source project.  This means its development and support i
 - There is a Spanish Telegram community for PT Magic which you may find here: https://t.me/PTMagic  
 - There is a Chinese Telegram community for PT Magic which you may find here: https://t.me/PTMagicCN
 
-## Bugs
+## Bugs & New Features
 - If you encounter a bug or have any suggestions for new features, please [create an issue here on github](https://github.com/PTMagicians/PT-Magic/issues) 
 
 
