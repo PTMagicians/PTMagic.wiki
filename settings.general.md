@@ -42,7 +42,7 @@ Your Profit Trailer default setting name
 ### Exchange
 The exchange you are running your Profit Trailer on.
 
-`Expected values: Bittrex, Binance, Poloniex`
+`Expected values: Bittrex, Binance, BinanceUS, Poloniex`
 
 ### StartBalance
 The balance you had in your wallet when you started working with Profit Trailer
