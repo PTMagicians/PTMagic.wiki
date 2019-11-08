@@ -6,7 +6,7 @@
 - [PT Magic Obsolete?](https://github.com/PTMagicians/PT-Magic/wiki/Is-PTMagic-Obsolete%3F)
 
 ### Getting Started
-- [Download](https://github.com/PTMagicians/PTMagic/wiki/Download-PTM)
+- [Download](https://github.com/PTMagicians/PTMagic/releases)
 - [Windows](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-Windows)
 - [Linux](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-Linux)
 - [MacOS](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-MacOS)
