@@ -10,7 +10,7 @@ PT Magic's ability to alter Profit Trailer settings based on market conditions i
 
 You can define **a variety of time-frames**, such as 15-minutes, 1-hour, 6-hours, 24-hours, 3-days, 30-days, etc. And PT Magic can trigger settings based on changes in any **combination of those time-frames**.  For example, if multiple short-term trends are down, but the longer-term trends are up, you might switch to an "IncomingBear" strategy to make buying new pairs more difficult.  If the trends across all your timeframes are negative, you might switch to a "SuperBear" strategy that only DCAs.  If multiple timeframes are ranging between -1% and +1%, you might switch to a "Sideways" strategy to by and sell more easily, on smaller movements.  Or, if the long-term trends are negative, but the short-term trends are positive, you might switch to a "BullTrap" or "IncomingBull" strategy which buys and sells more conservatively until the trend becomes clear.  
 
-There are **no limits to the number of time-frames and market conditions** you can define and analyze.  And for each of these, you can create a customized set of buy and sell strategies.
+There are **no limits to the number of time-frames and market conditions** you can define and analyze.  And for each of these, you can create a customized set of buy, sell, DCA, indicator, and money-management strategies.
 
 ## Coin-Specific Settings
 
