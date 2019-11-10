@@ -1,4 +1,4 @@
-**Profit Trailer Magic** analyzes price trends of your trading pairs (defined in the **Profit Trailer** settings) and updates the **Profit Trailer** setting files with values you chose for the matching market conditions. 
+**Profit Trailer Magic** analyzes market price trends, then modifies your PT default settings (stored locally in your PTM folder) according to your PTM analzyer settings, then uploads the result to the Profit Trailer server. 
 
 ![](https://i.imgur.com/urBObzs.png)
 
