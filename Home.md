@@ -32,7 +32,7 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 
 - Use PT Magic to **adjust your money management and risk management** settings based on changing market conditions, or individual coin performance.  Dynamically adjust initial purchase costs, the number of pairs allowed, keep-balance percentage, minimum buy volume, sell-wall settings, allowed spread and slippage, and any other PT setting which helps you manage your risk.
 
-- With PTM there is **no need to maintain "whitelists" or "blacklists"** of individual coins.  Your Single Market Settings can identify coins you wish to avoid based, and turn on **Sell Only Mode** for those individual coins so you don't have to constantly manage such lists.
+- With PTM there is **no need to maintain "whitelists" or "blacklists"** of individual coins.  Your Single Market Settings can identify coins you wish to avoid based on their behavior, and turn on **Sell Only Mode** for those individual coins so you don't have to constantly manage such lists.
 
 - Manage all your settings from a **single location**. Rather than having to maintain and update multiple settings when tweaking and fine-tuning your settings and strategies, all of your settings for PT and PT Magic can be **managed from a single file**, or via the PT Magic web-interface. 
 
