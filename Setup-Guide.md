@@ -34,7 +34,7 @@ When you are finished your PTMagic folder should look like this:
 
 9. **Open "settings.analyzer.json"** with a text editor and adjust the settings to suit your needs  
 
-10. **Open "Monitor/appsettings.json"** with a text editor and adjust the PTMagicBasePath to your PT Magic root directory.  
+10. **Open "Monitor/appsettings.json"** with a text editor and adjust the PTMagicBasePath to your PT Magic directory.  
    _Hint:_ This is necessary for the monitor to get the data from the PT Magic bot.
 
     **Important:** Please check that you used _**DOUBLE**_ backslashes in the Path for WINDOWS (not necessary for Linux), not SINGLE backslashes. Otherwise you get the follwing error:
