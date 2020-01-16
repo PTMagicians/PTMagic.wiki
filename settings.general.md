@@ -13,13 +13,6 @@ Enables the test mode of PT Magic. When TestMode is enabled, no Profit Trailer f
 `Default: true`  
 `Expected values: true, false`
 
-### ProfitTrailerMajorVersion
-Major version of your Profit Trailer bot
-(If you are using 1.2.x the major version is "1", if you are using 2.x the major version is "2" and so on)
-
-`Default: 1`  
-`Expected values: 1, 2, 3 etc.`
-
 ### ProfitTrailerPath
 Absolute filepath to the Profit Trailer root directory.
 
@@ -42,7 +35,7 @@ Your Profit Trailer default setting name
 ### Exchange
 The exchange you are running your Profit Trailer on.
 
-`Expected values: Bittrex, Binance, BinanceUS, Poloniex`
+`Expected values: Bittrex, Binance, BinanceUS, BinanceFutures, Poloniex`
 
 ### StartBalance
 The balance you had in your wallet when you started working with Profit Trailer
