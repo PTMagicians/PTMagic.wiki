@@ -5,7 +5,7 @@
 
 2. **Download** ".NET Core 2.1 Runtime" here:
 
-   https://dotnet.microsoft.com/download/thank-you/dotnet-runtime-2.1.7-windows-hosting-bundle-installer
+   https://dotnet.microsoft.com/download
 
 3. **Start BOTH setups** and follow the instructions   
 
