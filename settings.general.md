@@ -95,6 +95,12 @@ The port to run your monitor on.
 `Default: 5000`  
 `Expected values: Integer`
 
+### AnalyzerChart
+If this value is left blank, the chart at the top of the Market Analyzer page will display a trading view chart of your base currency against USD.  However, if you are trading against USDT, you might not want to see a chart of USDTUSD, so you can enter another coin pair here.
+
+`Default: ""`  
+`Expected values: Any valid coin pair, e.g, "BTCUSD"`
+
 ### GraphIntervalMinutes
 The interval for the monitor market trend graph to draw points.
 
