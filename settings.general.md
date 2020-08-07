@@ -123,7 +123,7 @@ The refresh interval of your monitor main page.
 The platform to which the pair name will link if you click on it.
 
 `Default: TradingView`  
-`Expected values: TradingView, Exchange`
+`Expected values: Exchange, TradingView, TradingViewFutures`
 
 ### DefaultDCAMode
 The default mode of the DCA calculator to be used when you access it using your monitor.
