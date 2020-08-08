@@ -36,14 +36,12 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 
 - Manage all your settings from a **single location**. Rather than having to maintain and update multiple settings when tweaking and fine-tuning your settings and strategies, all of your settings for PT and PT Magic can be **managed from a single file**, or via the PT Magic web-interface. 
 
-- **Watch what your bot is doing in real time** with a compact interface that displays coins in your possible buy list, and the DCA and sell strategy status for the coins you currently hold.
-
-- Access the PTMagic monitor from anywhere, which also gives you the following:
-
-   - A live representation of **current market conditions**, as well as the live trends for every coin on your exchange.  
+- **Watch what your bot is doing in real time** with a compact interface designed to work on **small devices such as tablets and phones,** showing you: 
+   - Coins in your possible buy list, and the DCA and sell strategies for coins you currently hold.
+   - A live representation of **current market conditions**, as well as individual trends for every coin on your exchange.  
    - A **complete sales history and analysis** including dynamic projections for the upcoming months and year based on past performance.  
    - A **bag analyzer** showing detailed buy and sell data for coins you currently hold, including a customizable trading view chart for each coin.  
-   - An **dynamic DCA calculator** that automatically reads your current Profit Trailer settings, and generates the most accurate view possible of projected DCA costs, based on your **currently active DCA settings**.  
+   - A **dynamic DCA calculator** that automatically reads your Profit Trailer settings, and generates the most accurate view possible of projected DCA costs, based on your **currently active DCA settings**.  
    - All of your PTMagic settings and configurations, which can be edited in a simple GUI.
 
 - A complete **[wiki](https://github.com/PTMagicians/PT-Magic/wiki) and [Discord community](https://discord.gg/KYmHMfk)** to help you refine your strategies and understand how to take advantage of the full potential of Profit Trailer using PTMagic.
@@ -56,6 +54,9 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 - [Profit Trailer](http://www.profittrailer.com)
 - Windows, Linux, or MacOS
 
+### What does it look like?
+- Have a look at some [screenshots](https://github.com/PTMagicians/PT-Magic/wiki/Screenshots) 
+
 ### What exchanges are supported?
 - PTMagic currently works with any exchange that Profit Trailer supports.  
 
@@ -64,11 +65,8 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 ### How does it work?
 - Here is a [short overview](https://github.com/PTMagicians/PT-Magic/wiki/How-it-works)
 
-### What does it look like?
-- Have a look at some [screenshots](https://github.com/PTMagicians/PT-Magic/wiki/Screenshots) 
-
 ### How much does it cost?
-- PTMagic will always be __FREE!__  However, small [donations](https://github.com/PTMagicians/PTMagic/wiki/Contribute) are always welcome!  Our team has worked hard to keep PTMagic working with every version of Profit Trailer, as well as adding new features, fix bugs, and improve performance.  Buy them a few beers to keep them happy, and keep PTMagic development going!
+- PTMagic will always be __FREE!__  However, small [donations](https://github.com/PTMagicians/PTMagic/wiki/Contribute) are always welcome!  Our team has worked hard to keep PTMagic working with every version of Profit Trailer, as well as adding new features, and continually improving performance.  Buy them a few beers to keep them happy, and keep PTMagic development going!
 
 ---
 
