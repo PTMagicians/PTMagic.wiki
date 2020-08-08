@@ -1,3 +1,6 @@
+### OMG I forgot my password! 
+Relax! Just delete the file "settings.secure.json" in your "PTMagic" folder. You will be asked to create a new password as soon as you call the monitor website again.
+
 ### PT Magic or Monitor refuses to start (without errors)
 If you right click the CMD file and choose properties, then you should see something like “this has been downloaded from another computer and is blocked. Please unblock ...” Click the unblock box and apply.
 
