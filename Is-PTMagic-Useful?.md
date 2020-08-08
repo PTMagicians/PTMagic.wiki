@@ -19,9 +19,9 @@ So, you might create settings such as "LongTermDownTrend," "ShortTermUpTrend," "
 
 One of the best ways to adjust Profit Trailer settings based on changing market conditions is to use PT Magic's OFFSETPERCENT feature.  Rather than writing completely new settings and values for every market condition you specify, you can simply **increase or decrease the values of those settings by percentages**.  
 
-This approach works for every setting with a numerical value that you can adjust with PT Magic.  And, the effects between global market settings and coin-specific settings stack, so they work together to create **more finely-tuned and responsive settings** for every coin.  Most importantly, it makes tweaking your bot easier, since you **only have to adjust one number, in one place**, to quickly adjust the values of all your Global and Single Market strategies.
+This approach works for every setting with a numerical value that you can adjust with PT Magic.  And, the effects between global market settings and coin-specific settings stack, so they work together to create **more finely-tuned and responsive settings** for every coin.  Most importantly, it makes tweaking your bot easier, since you **only have to adjust one number, in one place**, to quickly adjust the values of **all** your Global and Single Market strategies.
 
 
 ## No Limits
 
-What PT Magic can do, is really only limited by what the user can imagine and successfully implement.  You can create a system of strategies for your bot that are a simple, or as complex, as you like.  PT Magic unleashes a whole new layer of possibilities when using Profit Trailer.
+What PT Magic can do, is really only limited by what the user can imagine and successfully implement.  You can create a system of strategies for your bot that are as simple or as complex as you like.  PT Magic unleashes a whole new level of possibilities when using Profit Trailer.
