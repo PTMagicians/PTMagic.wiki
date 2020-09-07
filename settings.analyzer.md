@@ -205,7 +205,7 @@ Minimum 24h volume for this setting to get triggered
 
 `Expected values: Float`
 
-#### Off Triggers
+#### OffTriggers
 Your off triggers for this setting
 
 ##### MarketTrendName
