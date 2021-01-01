@@ -1,5 +1,9 @@
 This is a description of the analyzer settings of the Profit Trailer Magic application. A guide for editing JSON files can be found [here](https://github.com/PTMagicians/PTMagic/wiki/Editing-JSON-files).
 ***
+[Market Analyzer](https://github.com/PTMagicians/PTMagic/wiki/settings.analyzer#marketanalyzer)
+[Global Settings](https://github.com/PTMagicians/PTMagic/wiki/settings.analyzer#globalsettings)
+[Single Market Settings](https://github.com/PTMagicians/PTMagic/wiki/settings.analyzer#singlemarketsettings)
+***
 # MarketAnalyzer
 ***
 ### StoreDataMaxHours
