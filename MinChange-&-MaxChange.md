@@ -1,6 +1,6 @@
 As some people may get confused by the variables called _MinChange_ and _MaxChange_ in our triggers in [settings-analyzer.json](https://github.com/PTMagicians/PTMagic/wiki/settings.analyzer) we want to explain these two variables and give some usage examples.
 
-In general _MinChange_ and _MaxChange_ are working as limits for our triggers.  It is easy to get confused by the names of the settings.  MinChange means anything above the value will trigger, while MaxChange means anything below the value will trigger.  Think of it this way: MaxChange = "what is the maximum allowed for the trigger to be true," or in other words, MaxChange = "what is the maximum allowed before the trigger is NOT true." 
+In general _MinChange_ and _MaxChange_ are working as limits for our triggers.  It is easy to get confused by the names of the settings.  MinChange means anything above the value will trigger, while MaxChange means anything below the value will trigger.  Think of it this way: MaxChange = "what is the maximum allowed for the trigger to be true," or in other words, MaxChange = "what is the maximum allowed before the trigger is NOT true."   The reverse is true for MinChange.
 
 Here is an example taken from our default settings of PT Magic for the global setting "BearSighted".
 
