@@ -1,6 +1,8 @@
 As some people may get confused by the variables called _MinChange_ and _MaxChange_ in our triggers in [settings-analyzer.json](https://github.com/PTMagicians/PTMagic/wiki/settings.analyzer) we want to explain these two variables and give some usage examples.
 
-In general _MinChange_ and _MaxChange_ are working as brackets for our triggers. But instead of lengthy text explanations let's jump right into an example taken from our default settings of PT Magic for the global setting "BearSighted".
+In general _MinChange_ and _MaxChange_ are working as limits for our triggers.  It is easy to get confused by the names of the settings.  MinChange means anything above the value will trigger, while MaxChange means anything below the value will trigger.  Think of it this way: MaxChange = "what is the maximum allowed for the trigger to be true," or in other words, MaxChange = "what is the maximum allowed before the trigger is NOT true." 
+
+Here is an example taken from our default settings of PT Magic for the global setting "BearSighted".
 
 **Example:**  
 ```
@@ -22,7 +24,7 @@ In general _MinChange_ and _MaxChange_ are working as brackets for our triggers.
         ],
 ```
 
-Let's start with the trigger for the trend called "Exchange24h". As you can see, _MinChange_ is set to -3% and _MaxChange_ is set to -1%. So the "bracket" for this trigger to be matched is from -3% up to -1%.  
+Consider the trigger for the trend "Exchange24h". As you can see, _MinChange_ is set to -3% and _MaxChange_ is set to -1%. So the "bracket" for this trigger to be matched is from -3% up to -1%.  
 
 This means that whenever the overall trend for "Exchange24h" is between -3% and -1% it will match this trigger.
 
