@@ -12,5 +12,5 @@ All donations are collected into a single wallet, and shared with the developmen
 
 ![QR](https://i.imgur.com/dYBA6n9.jpg)
 
-**BTC:** &nbsp; 17ETfMkWFoKnzbA5LP9gyLZdaVWJJwJFmw <br> **ETH:** &nbsp; 0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023<br>
-**LTC:** &nbsp; LPiH6P4vvx1eAjtth9854A89gVEWWtEWDS <br>  **USDT:** &nbsp; 0x97a0344929cdB0Dcb73002a5e4f9EdCF58338023 <br>
+**BTC:** &nbsp; 18SeDrsPFrUQvZBoaGsDqQriqC2J8nhqXq <br> **ETH:** &nbsp; 0x044ed6e985ca8963ae87a85c1cc59f3a48c7f4c4 <br>
+**LTC:** &nbsp; La83q2s1KGXjwuAz9YU6AN2LmPLWoaUbSD <br>  **USDT:** &nbsp; 0x044ed6e985ca8963ae87a85c1cc59f3a48c7f4c4 <br>
