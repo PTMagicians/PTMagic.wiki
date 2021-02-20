@@ -1,5 +1,4 @@
-With the **release of Profit Trailer 2.4**, and the ability to switch between settings, as well as the increasing complexity of dynamic strategies, quite a few people have asked whether tools such as PT Magic are necessary.  This couldn't be further from the truth. 
- While the the ability to switch settings in Profit Trailer is a welcome addition, it can hardly match the **robust abilities of PT Magic**.
+With the **release of Profit Trailer 2.4**, and the ability to switch between settings, as well as the increasing complexity of dynamic strategies, quite a few people have asked whether tools such as PT Magic are necessary.  While the the ability to switch settings in Profit Trailer is a welcome addition, and dynamic formulas make it easier to develop ever more complex buy and sell strategies, PTMagic can take everything Profit Trailer does to all new levels.
 
 ## Versatile and Powerful
 
