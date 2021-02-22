@@ -58,9 +58,7 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 - Have a look at some [screenshots](https://github.com/PTMagicians/PT-Magic/wiki/Screenshots) 
 
 ### What exchanges are supported?
-- PTMagic currently works with any exchange that Profit Trailer supports.  
-
-**However**, PTMagic can only pull market data (used for analyzing trends and changing settings) from CoinMarketCap.com or one of the following exchanges: **Bittrex**, **Binance**, **BinanceUS**, and **Poloniex**. 
+- PTMagic currently works with the following exchanges: **Bittrex**, **Binance**, **BinanceUS**, and **Poloniex**. 
 
 ### How does it work?
 - Here is a [short overview](https://github.com/PTMagicians/PT-Magic/wiki/How-it-works)
