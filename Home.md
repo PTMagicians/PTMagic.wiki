@@ -4,7 +4,7 @@
 # What is PTMagic?
 PTMagic is the most complete add-on for the crypto-currency trading bot **[Profit Trailer](https://profittrailer.com/)**.  It was originally created by Legedric (Christian Kühl) and TwixRaider, for their own personal use.  They decided to release it free to the public in February 2018, and it followed a robust development cycle based on significant user feedback and suggestions.  From the beginning, it was designed as a **free tool** that anyone could use to maximize the hidden potential of Profit Trailer.
 
-## Purpose 
+## Feature Highlights 
 - To automatically update Profit Trailer's strategies and settings based on the changing trends of the entire market, using current market conditions to modify your buy, sell, DCA, indicators, and money-management settings. 
 - To automatically adjust coin-specific settings for each coin based on their individual performance, allowing for protection from poorly performing coins, or to take advantage of coins that are performing well.
 - To provide a simplified GUI that allows you to manage your settings and view details about the status of PTMagic and Profit Trailer, current holdings, sales history, calculations on potential DCAs, and current market trends.
@@ -20,7 +20,7 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 
 ---
 
-# Feature Highlights:
+# Feature Details:
 - Define **Global Settings** to automatically modify any part of Profit Trailer's currently active PAIRS/DCA/INDICATORS settings based on changing market trends.  PT Magic can change **any setting** that is available to Profit Trailer.  
 
 - Define **Single Market Settings** to automatically modify Profit Trailer's coin-specific settings, based on each coin's individual behavior.  **This is where PTM really shines!**  You can define as many coin-specific setting as you can imagine, for a wide variety of price action.  PTM will monitor and change the settings for every coin on your exchange based on the behaviors you specify.  From minor adjustments to completely different sets of strategies, PTM converts ProfitTrailer **from a blunt instrument to a surgical tool** that can analyze and alter your strategies for every single coin.
