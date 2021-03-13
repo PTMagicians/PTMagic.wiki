@@ -6,7 +6,7 @@ PTMagic is an open-source, free project, developed and maintained by its users. 
 - If you have **experience coding**, please read our [CONTRIBUTING.md](https://github.com/PTMagicians/PT-Magic/blob/master/CONTRIBUTING.md) check the current issues, and start working on your first pull request.
 
 ## Donations:
-A small donation for a few beers, will go a long way toward keeping the dev team happy and working on future updates.  If you find PTMagic useful, please express your appreciation using any of the addresses below.  
+A small donation for a few beers will go a long way toward keeping the dev team happy and working on future updates!  If you find PTMagic useful, please express your appreciation using any of the addresses below.  
 
 All donations are collected into a single wallet, and shared with the development team.<br>
 
