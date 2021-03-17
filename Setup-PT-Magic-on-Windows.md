@@ -3,7 +3,7 @@
 1. **Backup** your Profit Trailer directory  
    _Info:_ This is just a safety step in case anything goes wrong you do not loose any data.
 
-2. **Download** ".NET Core 2.1 Runtime" here:
+2. **Download** ".NET Core" here:
 
    https://dotnet.microsoft.com/download
 
