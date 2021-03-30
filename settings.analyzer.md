@@ -76,7 +76,7 @@ Tip:  When creating a market trend limited to specific coins, MaxMarkets should 
 #### TrendThreshold
 Coins exceeding this threshold (either positive or negative) will be excluded when calculating the market trend average.  This can be helpful when a few coins are so extremely volatile they skew the market trend average so much that it doesn't accurately reflect the current state of the wider market, thereby preventing Global and SMS triggers from activating which otherwise would not.
 
-Tip:  You can see which coins have been excluded by this setting in the analyzer log, below the generation of each market trend average.
+Tip:  You can see which coins have been excluded by this setting in the analyzer log.
 
 `Default: 0 (No coins will be excluded from the market trend averages)`  
 `Expected values: An integer representing a percentage change.  `
