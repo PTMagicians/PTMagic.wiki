@@ -33,7 +33,7 @@ Your Profit Trailer default setting name
 `Default: default`  
 
 ### Exchange
-The exchange you are running your Profit Trailer on.
+The exchange you are running your Profit Trailer on. **NOTE: When using BinanceFutures, Quarterly Contracts will automatically be ignored.**  See [PTM 2.5.8 notes](https://github.com/PTMagicians/PTMagic/releases/edit/2.5.8). 
 
 `Expected values: Bittrex, Binance, BinanceUS, BinanceFutures, Poloniex`
 
