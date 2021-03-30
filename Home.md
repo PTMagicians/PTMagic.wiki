@@ -59,7 +59,7 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 
 ### What exchanges are supported?
 - PTMagic currently works with the following exchanges: **Bittrex**, **Binance**, **BinanceUS**, **BinanceFutures**, and **Poloniex**
-<br>(NOTE: When using **BinanceFutures**, quarterly contracts will be automatically disabled.  See [PTM 2.5.8 notes](https://github.com/PTMagicians/PTMagic/releases/edit/2.5.8) for details). 
+<br>(NOTE: When using **BinanceFutures**, quarterly contracts will be automatically disabled.  See [PTM 2.5.8 notes](https://github.com/PTMagicians/PTMagic/releases/2.5.8) for details). 
 
 ### How does it work?
 - Here is a [short overview](https://github.com/PTMagicians/PT-Magic/wiki/How-it-works)
