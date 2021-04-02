@@ -17,9 +17,9 @@ When you are finished your PTMagic folder should look like this:
 6. **Create your default settings files**   
 - Go to your Profit Trailer monitor in your browser
 - Navigate to Config -> PAIRS
-- Create a new text file and copy the entire settings text over into the new text file.  Save the file as PAIRS.properties, in the "PTMagic/_presets/Default folder"
-- Repeat this step for DCA and INDICATORS.properties files
-   _Hint:_ This will take your personal Profit Trailer settings as default settings for PT Magic.
+- Use your current Profit Trailer settings to create your default settings for PT Magic: create a new text file on your local machine, and copy the entire PAIRS text and paste into the new text file.  Save the file as PAIRS.properties, in the "PTMagic/_presets/Default folder"
+- Repeat this step for DCA and INDICATORS
+   _Hint:_ you can also use the "download" button on the PT interface.  However you might need to rename the files.
 
 7. **Open "settings.general.json"** in your PTMagic folder, with a text editor and adjust the settings to your needs  
    _Hint:_ Double check the setting for "**ProfitTrailerPath**" -- if it is not correct, you will run into issues.
