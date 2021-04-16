@@ -1,7 +1,14 @@
 ### Specifying Coin-Pairs
 Starting with PTM 2.5.9, settings in **setting.analyzer.json** that requires you to specify a coin (e.g., [IgnoredMarkets](https://github.com/PTMagicians/PTMagic/wiki/settings.analyzer#ignoredmarkets) or [AllowedMarkets](https://github.com/PTMagicians/PTMagic/wiki/settings.analyzer#allowedmarkets)) will match either the coin or the coin pair. This means users can continue to specify the market (eg., "BTCUSDT, ETHUSDT, LINKUSDT") or the coin name only ("BTC, ETH, LINK").  
+* NOTE:  **When "Platform" is set to CoinMarketCap, the base currency should never be specified.**  Markets will always be priced against your "TrendCurrency."
 
-NOTE:  When "Platform" is set to CoinMarketCap, the base currency should never be specified.  Markets will always be priced against your "TrendCurrency."
+### Analyzer Non-Numeric Values
+In the PTM Analyzer, any PT parameters in PairsProperties, DCAProperties, or IndicatorProperties taking a non-numeric value (eg., "DEFAULT_sell_only_mode_enabled", "DEFAULT_buy_strategy_formula") should have their values defined within quotes. Example:
+
+* "DEFAULT_sell_only_mode_enabled": "true",
+* "DEFAULT_SO1_take_profit_target": "SB * 1.75",
+* "DEFAULT_trailing_stop_loss_trigger_arm": "(SB * 1.5) + 0.5",
+ 
 
 ### Multiple instances of PT Magic
 If you have more than one **Profit Trailer** bot, you also can install and start multiple instances of **PT Magic**.  Simply specify the different ports for you PT bots, and use different ports for your PTMagic monitors.
