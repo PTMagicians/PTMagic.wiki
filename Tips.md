@@ -11,7 +11,7 @@ In the PTM Analyzer, any PT parameters in PairsProperties, DCAProperties, or Ind
  
 
 ## Multiple instances of PT Magic
-If you have more than one **Profit Trailer** bot, you also can install and start multiple instances of **PT Magic**.  Simply specify the different ports for you PT bots, and use different ports for your PTMagic monitors.
+If you have more than one **Profit Trailer** bot, you should also install and start multiple instances of **PT Magic**.  Simply specify the different ports for you PT bots, and use different ports for your PTMagic monitors.
 
 ## Use PT Magic monitor for Profit Trailer Feeder
 If you already use **Profit Trailer Feeder** and want **PT Magic** to act as an information dashboard only, you can run it in Testmode. See [this](https://github.com/PTMagicians/PT-Magic/issues/26) and [this](https://github.com/PTMagicians/PT-Magic/issues/22). **PT Magic** then will only collect summary data for the dashboard but will NOT change your settings (that would be Feeders job).  
