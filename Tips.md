@@ -6,7 +6,7 @@ Starting with PTM 2.5.9, settings in **setting.analyzer.json** that requires you
 In the PTM Analyzer, any PT parameters in PairsProperties, DCAProperties, or IndicatorProperties taking a non-numeric value (eg., "DEFAULT_sell_only_mode_enabled", "DEFAULT_buy_strategy_formula") should have their values defined within quotes. Example:
 
 * "DEFAULT_sell_only_mode_enabled": "true",
-* "DEFAULT_SO1_take_profit_target": "SB * 1.75",
+* "DEFAULT_DCA_enabled": "false",
 * "DEFAULT_trailing_stop_loss_trigger_arm": "(SB * 1.5) + 0.5",
  
 
