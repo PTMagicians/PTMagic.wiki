@@ -3,10 +3,9 @@ Starting with PTM 2.5.9, settings in **setting.analyzer.json** that requires you
 * NOTE:  **When "Platform" is set to CoinMarketCap, the base currency should never be specified.**  Markets will always be priced against your "TrendCurrency."
 
 ## Analyzer Non-Numeric Values
-In the PTM Analyzer, any PT parameters in PairsProperties, DCAProperties, or IndicatorProperties taking a non-numeric value (eg., "DEFAULT_sell_only_mode_enabled", "DEFAULT_buy_strategy_formula") should have their values defined within quotes. Example:
+In the PTM Analyzer file, any PT parameters in PairsProperties, DCAProperties, or IndicatorProperties taking a non-numeric value (with the exception of "true" or "false") should have their values defined within quotes. Quotes are never needed when editing the Analyzer via the web GUI (they are automatically added when necessary).  Examples:
 
-* "DEFAULT_sell_only_mode_enabled": "true",
-* "DEFAULT_DCA_enabled": "false",
+* "DEFAULT_sell_only_mode_enabled": true,
 * "DEFAULT_trailing_stop_loss_trigger_arm": "(SB * 1.5) + 0.5",
  
 
