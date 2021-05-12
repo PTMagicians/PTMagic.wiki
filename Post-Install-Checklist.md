@@ -2,11 +2,7 @@ This checklist will help you to verify your installation and to find a solution 
 
 If you do net find a solution for your problem feel free to raise an issue in our issue tracker. There is also a [Discord channel](https://discordapp.com/invite/NgS52wj) now where you might get answers.
 
-### Profit Trailer path is correct
-Make sure the path in your **settings.general.json** points to the folder where **Profit Trailer** is installed ([Details](https://github.com/PTMagicians/PTMagic/wiki/settings.general)).
-
-![](https://i.imgur.com/Mu4pvi4.png)
-
+### Path is correct
 For the monitor to work you need to set this path in the **appsettings.json** in the **monitor** folder, too.
 
 ![](https://i.imgur.com/0HTPOMA.png)
