@@ -66,7 +66,7 @@ If you wish to use CoinMarketCap market data in your analyzer settings, you will
 `Expected values: String`
 
 ### ProfitTrailerServerAPIToken
-You must assign a server API token in the file **application.properties** in your Profit Trailer folder for PTMagic to gain access PT's data. Any custom string will work (e.g., server.api_token=mybtcbot).  Assign the same value to this setting.  Required.
+You must assign a server API token in your PT Account Settings for PTMagic to gain access PT's data.  This is just an identifier PT uses in case you have more than one bot running on the same license.  Any custom string will work (e.g., "mybtcbot").  Assign the same value to this setting in your PTM settings.  **This has nothing to do with your exchange API key.**  Required.
 
 `Default: ""`  
 `Expected values: String`
