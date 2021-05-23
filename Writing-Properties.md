@@ -1,7 +1,7 @@
 This page is here to explain how to setup your settings correctly to overwrite the PAIRS.PROPERTIES, DCA.PROPERTIES or INDICATORS.PROPERTIES of your Profit Trailer using PT Magic.
 
 # General
-In general you have two options to specify settings for Profit Trailer to get used by PT Magic.  You can have a single set of PAIRS/DCA/INDICATORS settings in your default folder, and specify individual changes in your global settings, OR you can have a differet set of settings files for EVERY global setting.  You can also use a combination of these two approaches.
+In general you have two options to specify settings for Profit Trailer to get used by PT Magic.  You can have a single set of PAIRS/DCA/INDICATORS settings in your default folder and specify individual settings changes to your PT config, OR you can have a different set of settings files for EVERY global setting that will completely replace your entire PT config.  You can also use a combination of these two approaches.
 
 ## 1. Using a preset file
 By using a preset file, you are able to load a complete file when a global setting is true (for example PAIRS.PROPERTIES) and apply them to your Profit Trailer settings. However, if you specify a settings files it MUST be located in a folder "_presets/SETTINGNAME/" to be found by PTMagic.  The name of the folder must EXACTLY match the name of the global setting.  If there is no matching folder and file, you will get an error and PTM will stop giving you an error:  **Loading XXX.properties failed for setting GLOBALSETTINGNAME:  The remote server returned an error: (404) Not Found.**
