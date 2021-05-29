@@ -113,7 +113,7 @@ Copy and paste the following:
 >   "script": "Monitor/Monitor.dll",
 >   "node_args": [],
 >   "log_date_format": "YYYY-MM-DD HH:mm Z",
->   "exec_interpreter": "don't",
+>   "exec_interpreter": "dotnet",
 >   "exec_mode": "fork",
 >   "autorestart": true
 >  }]
