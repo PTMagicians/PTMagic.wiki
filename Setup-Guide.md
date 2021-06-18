@@ -4,7 +4,7 @@
 
    https://github.com/PTMagicians/PT-Magic/releases  
 
-3. **Unpack** the ZIP file to a location you want to use for PT Magic
+3. **Unpack** the ZIP file to a location you want to use for PT Magic.  Inside your Profit Trailer folder is often a good location.
 
 4. **Copy** all files and the folder "Monitor" located in "_default settings (YOUR TRADING CURRENCY)" to the folder "PTMagic"  
 _Hint:_ Only copy the files that are meant for your trading currency!  
