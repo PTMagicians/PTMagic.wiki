@@ -27,8 +27,7 @@ The URL to your profit trailer monitor
 `Default: http://localhost:8080/`  
 
 ### ProfitTrailerDefaultSettingName
-Your Profit Trailer default setting name
-(needed to change your settings for PT 2.0 and above)
+The name of the Profit Trailer active configuration that you want PTM to change.
 
 `Default: default`  
 
