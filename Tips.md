@@ -13,7 +13,7 @@ In the PTM Analyzer file, any PT parameters in PairsProperties, DCAProperties, o
 If you have more than one **Profit Trailer** bot, you should also install and start multiple instances of **PT Magic**.  Simply specify the different ports for you PT bots, and use different ports for your PTMagic monitors.
 
 ## Use PT Magic monitor for Profit Trailer Feeder
-If you already use **Profit Trailer Feeder** and want **PT Magic** to act as an information dashboard only, you can run it in Testmode. **PT Magic** then will only collect summary data for the dashboard but will NOT change your settings (that would be Feeders job).  
+If you already use **Profit Trailer Feeder** and want **PT Magic** to act as an information dashboard only, you can run it in Testmode. **PT Magic** then will only collect summary data for the dashboard but will NOT change your settings (that would be Feeder's job).  
 However, please be aware that this may lead to occasional read errors from either add-on, or Profit Trailer itself. Although PT Magic won't write to files, it does read from them so if PT Feeder is currently writing to a file that PT Magic wants to read from, it will trigger errors.
 
 ## Start PT Magic with pm2
