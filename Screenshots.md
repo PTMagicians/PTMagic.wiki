@@ -1,11 +1,11 @@
 # Dashboard
-![Imgur](https://i.imgur.com/82fTEZ5.jpg)
+![dashboard](https://i.ibb.co/QJrDB76/Desktop.jpg)
 
 # Market Analyzer
-![Imgur](https://i.imgur.com/Gp0YOxO.jpg)
+![Imgur](https://i.ibb.co/hyXGSGP/market-analyzer.jpg)
 
 # Sales Analyzer
-![Imgur](https://i.imgur.com/gsRrO7m.jpg)
+![Imgur](https://i.ibb.co/GQ6KmyG/Sales-analyzer.jpg)
 
 # DCA Analyzer
 ![Imgur](https://i.imgur.com/9i6Eila.jpg)
