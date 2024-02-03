@@ -11,12 +11,12 @@ PTMagic is the most complete add-on for the crypto-currency trading bot **[Profi
 
 
 ## Profit TrailerApproved 
-PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, and is [officially approved](https://wiki.profittrailer.com/doku.php?id=third_party_resources) for use with their product.  PTMagic is **completely safe** to use -- it doesn't have access to your exchange account or API keys -- it only updates your Profit Trailer buy and sell settings.
+PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, and is [officially approved](https://wiki.profittrailer.com/doku.php?id=third_party_resources) for use with their product.  PTMagic is **completely safe** to use -- it doesn't have access to your exchange account or API keys -- it only updates your Profit Trailer settings.
 
 ![Official Add-on](https://i.imgur.com/ftdu5pR.png)
 
-## Donations 
-**PTMagic will always be completely FREE!**  However, we have a few developers working hard to add new features, and keep PTM working.  You are welcome to show your appreciation with a small **[donation](https://github.com/PTMagicians/PTMagic/wiki/Contribute)**.
+## Contributions
+**PTMagic will always be completely FREE and OPEN SOURCE!**  All code contributions are welcome, and will be considered by the developers.  We have a few developers working hard to add new features, and keep PTMagic working, and users are welcome to show their appreciation with a small **[donation](https://github.com/PTMagicians/PTMagic/wiki/Contribute)**.  
 
 ---
 
@@ -30,19 +30,18 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 - Manage an **unlimited** number of setting triggers and strategies.  Profit Trailer can already switch between "Bear," "Bull," and "Normal" settings based on a 24 hour trend, but with PT Magic there are **no limits to the number of market conditions and settings you can specify**: e.g., "Tanking," "LongTermBear," "IncomingBear," "OutgoingBear," "SidewaysUp," "SidewaysDown," "IncomingBull," "OutgoingBull," "SuperBull," etc...   Using **any combination of trends across any combination of timeframes**, your bot can recognize a more subtle variety of changing market conditions, allowing you to create a more robust over-all trading strategy that goes beyond a simplistic "bear" or "bull" mentality. 
  See: [Is PTMagic Necessary?](https://github.com/PTMagicians/PTMagic/wiki/Is-PTMagic-Necessary%3F)
 
-- Use PT Magic to **adjust your money management and risk management** settings based on changing market conditions, or individual coin performance.  Dynamically adjust initial purchase costs, the number of pairs allowed, leverage, keep-balance percentage, minimum buy volume, sell-wall settings, allowed spread and slippage, and any other PT setting which helps you manage your risk.
+- Use PT Magic to **adjust your money management and risk management** settings based on changing market conditions, or individual coin performance.  Automatically adjusts initial purchase costs, the number of pairs allowed, leverage, keep-balance percentage, minimum buy volume, sell-wall settings, allowed spread and slippage, and any other PT setting which helps you manage your risk.
 
-- With PTM there is **no need to maintain "whitelists" or "blacklists"** of individual coins.  Your Single Market Settings can identify coins you wish to avoid based on their behavior, and turn on **Sell Only Mode** for those individual coins so you don't have to constantly manage such lists.
-
-- Manage all your settings from a **single location**. Rather than having to maintain and update multiple settings when tweaking and fine-tuning your settings and strategies, all of your settings for PT and PT Magic can be **managed from a single file**, or via the PT Magic web-interface. 
+- With PTMagic there is **no need to maintain "whitelists" or "blacklists"** of individual coins.  Your Single Market Settings can identify coins you wish to avoid based on their age, volume, or past behavior, and turn on **Sell Only Mode** or even disable them so they don't appear in your PBL, so you don't have to constantly manage such lists.
 
 - **Watch what your bot is doing in real time** with a compact interface designed to work on **small devices such as tablets and phones,** showing you: 
-   - Coins in your possible buy list, and the DCA and sell strategies for coins you currently hold.
+   - Coins and their strategies in both your possible buy list and your current positions.
    - A live representation of **current market conditions**, as well as individual trends for every coin on your exchange.  
    - A **complete sales history and analysis** including dynamic projections for the upcoming months and year based on past performance.  
    - A **bag analyzer** showing detailed buy and sell data for coins you currently hold, including a customizable trading view chart for each coin.  
    - A **dynamic DCA calculator** that automatically reads your Profit Trailer settings, and generates the most accurate view possible of projected DCA costs, based on your **currently active DCA settings**.  
-   - All of your PTMagic settings and configurations, which can be edited in a simple GUI.
+   - Your current PTMagic settings and configurations, which can be edited via the GUI.
+   - Your current PT Active Config which can be edited directly via the PTMagic GUI.
 
 - A complete **[wiki](https://github.com/PTMagicians/PT-Magic/wiki) and [Discord community](https://discord.gg/KYmHMfk)** to help you refine your strategies and understand how to take advantage of the full potential of Profit Trailer using PTMagic.
 
@@ -53,6 +52,7 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 ### Software Requirements
 - [Profit Trailer](http://www.profittrailer.com)
 - Windows, Linux, or MacOS
+- .NET version 7
 
 ### What does it look like?
 - Have a look at some [screenshots](https://github.com/PTMagicians/PT-Magic/wiki/Screenshots) 
@@ -98,10 +98,10 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 This work is licensed under a [Creative Commons Attribution-NonCommercial 4.0 International License](http://creativecommons.org/licenses/by-nc/4.0/).
 
 ### Why are you doing all this for free?
-Because we can. Yes, it is as simple as that. Well... and because we have fun developing software.  However, [donations are always welcome](https://github.com/PTMagicians/PTMagic/wiki/Contribute)! 
+Because we can. Yes, it is as simple as that. Well... and because we have fun developing software. 
 
 ### Why are there two repositories for this project?
-After the original creator of PTMagic went MIA, those of us committed to continuing the project cloned the repository in December 2018 in order to more easily access, administer, and further develop and update it to keep it functioning with the latest versions of Profit Trailer.  The original repository still contains a history of older issues and enhancement requests for future reference, however it is no longer being updated.
+After the original creator of PTMagic briefly went MIA, those of us committed to continuing the project cloned the repository in December 2018 in order to more easily access, administer, and further develop and update it, to keep it functioning with the latest versions of Profit Trailer.  The original repository still contains a history of older issues and enhancement requests for future reference, however it is no longer being updated.
 
 ---
 
@@ -109,7 +109,7 @@ After the original creator of PTMagic went MIA, those of us committed to continu
 By using, or simply downloading, Profit Trailer Magic you understand and accept the following Terms of Use:  
 - Profit Trailer Magic is provided "AS IS" without warranty of any kind
 - Profit Trailer Magic is able to remove or limit any features at any time
-- Profit Trailer Magic may not be accounted for any loss of data or misbehaviour
+- Profit Trailer Magic may not be accounted for any loss of data, funds, or any other effects on Profit Trailer or the systems running it
 - Profit Trailer Magic does not own any data the program may have access to while it is running 
 
 
