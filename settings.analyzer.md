@@ -131,7 +131,7 @@ Properties for INDICATORS.PROPERTIES
 ***
 # SingleMarketSettings
 ***
-Each SingleMarketSetting can check for one of the three types: AgeDays, 24hVolume, or MarketTrend, but not more than one of those in any trigger.
+Each SingleMarketSetting can check either the MarketTrend, Volume, or AgeDays, but not more than one of those in any one trigger.  So in addition to any market trends, if you want to check volume, or age, they must have their own trigger.
 
 #### SettingName
 UNIQUE name of your setting
