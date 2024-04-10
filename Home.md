@@ -21,7 +21,7 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 ---
 
 # Feature Details:
-- Define **Global Settings** to automatically modify any part of Profit Trailer's currently active PAIRS/DCA/INDICATORS settings based on changing market trends.  PT Magic can change **any setting** that is available to Profit Trailer. 
+- Define **Global Settings** based on changing market trends, to automatically modify individual settings and values for Profit Trailer's currently active PAIRS/DCA/INDICATORS settings. PT Magic can change **any setting** that is available to Profit Trailer. 
 
 - Create independent PAIRS, DCA, or INDICATORS properties files to switch between depending on market conditions.  There are no limits to the number of market conditions, or settings files you can use.
 
