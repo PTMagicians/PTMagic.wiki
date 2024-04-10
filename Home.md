@@ -23,7 +23,7 @@ PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, an
 # Feature Details:
 - Define **Global Settings** based on changing market trends, to automatically modify individual settings and values for Profit Trailer's currently active PAIRS/DCA/INDICATORS settings. PT Magic can change **any setting** that is available to Profit Trailer. 
 
-- Create independent PAIRS, DCA, or INDICATORS properties files to switch between depending on market conditions.  There are no limits to the number of market conditions, or settings files you can use.
+- Create entire PAIRS, DCA, or INDICATORS properties files to switch between depending on market conditions.  There are no limits to the number of market conditions, or settings files you can use.  This allows for a wide variety of complete trading strategies for different market conditions.
 
 - Define **Single Market Settings** to automatically modify Profit Trailer's coin-specific settings, based on each coin's individual behavior.  **This is where PTM really shines!**  You can define as many coin-specific setting as you can imagine, for a wide variety of price action.  PTM will monitor and change the settings for every coin on your exchange based on the behaviors you specify.  From minor adjustments to completely different sets of strategies, PTM converts ProfitTrailer **from a blunt instrument to a surgical tool** that can analyze and alter each individual setting for every single coin.
 
