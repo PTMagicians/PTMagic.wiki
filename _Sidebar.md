@@ -12,6 +12,7 @@
 - [MacOS](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-MacOS)
 - [Setup Guide](https://github.com/PTMagicians/PT-Magic/wiki/Setup-Guide)
 - [Tips](https://github.com/PTMagicians/PT-Magic/wiki/Tips)
+- [Discord](https://discord.gg/KYmHMfk)
 
 ### Settings
 - [settings.general](https://github.com/PTMagicians/PT-Magic/wiki/settings.general)
