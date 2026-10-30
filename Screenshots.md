@@ -2,10 +2,10 @@
 ![dashboard](https://i.ibb.co/QJrDB76/Desktop.jpg)
 
 # Market Analyzer
-![Imgur](https://i.ibb.co/hyXGSGP/market-analyzer.jpg)
+![Imgur](https://i.ibb.co/MxpQ7Vxw/Screenshot-2026-10-30-145858.png)
 
 # Sales Analyzer
-![Imgur](https://ibb.co/cStVQFSf)
+![Imgur](https://i.ibb.co/GQ6KmyG/Sales-analyzer.jpg)
 
 # DCA Analyzer
 ![Imgur](https://i.imgur.com/9i6Eila.jpg)
