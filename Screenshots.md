@@ -5,7 +5,7 @@
 ![Imgur](https://i.ibb.co/hyXGSGP/market-analyzer.jpg)
 
 # Sales Analyzer
-![Imgur](https://i.ibb.co/GQ6KmyG/Sales-analyzer.jpg)
+![Imgur](https://ibb.co/cStVQFSf)
 
 # DCA Analyzer
 ![Imgur](https://i.imgur.com/9i6Eila.jpg)
