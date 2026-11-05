@@ -1,8 +1,8 @@
 
 ![](https://i.imgur.com/7bmfIZQ.jpg)
 ***
-### [**Latest Release**](https://github.com/PTMagicians/PTMagic/releases/)
-***
+### [Latest Release](https://github.com/PTMagicians/PTMagic/releases/)
+[Road Map](https://github.com/PTMagicians/PTMagic/wiki)
 # What is PTMagic?
 PTMagic is the most complete add-on for the crypto-currency trading bot **[Profit Trailer](https://profittrailer.com/)**.  It was originally created by Legedric (Christian Kühl) and TwixRaider, for their own personal use, but they decided to release it free to the public in February 2018.  Since then, it has continued to follow a robust development cycle based on user feedback and suggestions, as a **FREE** tool that anyone could use to maximize the hidden potential of Profit Trailer.
 
