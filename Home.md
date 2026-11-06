@@ -1,119 +1,154 @@
 
-![](https://i.imgur.com/7bmfIZQ.jpg)
-***
-### [Latest Release](https://github.com/PTMagicians/PTMagic/releases/)
-[Road Map](https://github.com/HojouFotytu/PTM_2.10_Roadmaps_Handoffs/blob/main/ROADMAP.md)
+![PTMagic](https://i.imgur.com/7bmfIZQ.jpg)
+
+**[Latest Release](https://github.com/PTMagicians/PTMagic/releases/latest)** | **[Development Roadmap](https://github.com/HojouFotytu/PTM_2.10_Roadmaps_Handoffs/blob/main/ROADMAP.md)** | **[Discord Community](https://discord.gg/KYmHMfk)**
+
 # What is PTMagic?
-PTMagic is the most complete add-on for the crypto-currency trading bot **[Profit Trailer](https://profittrailer.com/)**.  It was originally created by Legedric (Christian Kühl) and TwixRaider, for their own personal use, but they decided to release it free to the public in February 2018.  Since then, it has continued to follow a robust development cycle based on user feedback and suggestions, as a **FREE** tool that anyone could use to maximize the hidden potential of Profit Trailer.
 
-## Feature Highlights 
-- Automatically update Profit Trailer's settings based on the changing trends of the market, to modify your buy, sell, DCA, indicators, money-management, or any setting. 
-- Automatically adjust coin-specific settings for each coin based on their individual performance regardless of market trends, for protection from poorly performing coins or to take advantage of coins that are performing well.
-- Provides a simplified GUI that allows you to manage your settings and view details about the status of PTMagic and Profit Trailer, current holdings, sales history, calculations on potential DCAs, and current market trends.
+**PTMagic (Profit Trailer Magic)** is a free, open-source companion for the cryptocurrency trading bot **[ProfitTrailer](https://profittrailer.com/)**.
 
+PTMagic continuously analyzes cryptocurrency market conditions and individual coin performance, automatically adjusting ProfitTrailer's **buy, sell, DCA, indicator, money management, and other settings** as conditions change.
 
-## Profit TrailerApproved 
-PTMagic has been thoroughly reviewed and examined by the Profit Trailer team, and is [officially approved](https://wiki.profittrailer.com/doku.php?id=third_party_resources) for use with their product.  PTMagic is **completely safe** to use -- it doesn't have access to your exchange account or API keys -- it only updates your Profit Trailer settings.
+Rather than relying on static trading configurations, PTMagic enables sophisticated, adaptive strategies that respond to both overall market trends and individual coin behavior — without requiring constant manual intervention.
+
+PTMagic also includes a comprehensive, web-based **Monitor** for tracking market conditions, trading activity, performance, positions, and bot configurations.
+
+---
+
+# Key Features
+
+## Automated Strategy Management
+
+### Global Settings — Adapt to Market Conditions
+
+- Automatically modify individual properties in ProfitTrailer's active **PAIRS, DCA, and INDICATORS** settings.
+- Switch between entirely different PAIRS, DCA, and INDICATORS configuration files as market conditions change.
+- Define an **unlimited number of market conditions and strategies**, using combinations of trends across multiple configurable timeframes.
+- Go beyond simple Bull, Bear, and Normal classifications with conditions such as *Tanking, LongTermBear, IncomingBear, OutgoingBear, SidewaysUp, SidewaysDown, IncomingBull,* and *SuperBull*.
+
+PTMagic can modify **any setting available to ProfitTrailer**, allowing complete trading strategies to adapt automatically to changing market conditions.
+
+### Single Market Settings — Adapt to Individual Coins
+
+- Automatically apply coin-specific settings based on individual price trends, historical performance, trading volume, coin age, and other configurable conditions.
+- Manage each coin independently of overall market conditions.
+- Make minor adjustments to individual settings or apply substantially different trading strategies to different coins.
+- Automatically identify undesirable coins and apply **Sell Only Mode (SOM)** or disable trading, including exclusion from ProfitTrailer's Possible Buy List (PBL).
+- Reduce the need for manually maintained coin whitelists and blacklists.
+
+**Global Settings and Single Market Settings work together**, allowing PTMagic to adapt both market-wide strategies and individual coin configurations.
+
+### Dynamic Money and Risk Management
+
+Automatically adjust ProfitTrailer's risk and money management settings according to market conditions or individual coin performance, including:
+
+- Initial purchase costs and position sizing.
+- Maximum number of trading pairs.
+- Leverage and keep-balance percentages.
+- Minimum buy volume.
+- Sell-wall settings.
+- Allowed spread and slippage.
+- Buy, sell, and DCA rules.
+- Individual coin trading restrictions.
+
+These controls allow users to design responsive trading strategies that automatically adjust exposure and behavior as conditions change.
+
+See **[Is PTMagic Necessary?](https://github.com/PTMagicians/PTMagic/wiki/Is-PTMagic-Necessary%3F)** for more information.
+
+## PTMagic Monitor
+
+A comprehensive web interface designed for **desktops, tablets, and phones**, providing:
+
+- **Trading Dashboard:** View coins and their strategies in ProfitTrailer's Possible Buy List and current positions, along with bot status and trading activity.
+- **Market Analyzer:** Monitor current market conditions and individual coin trends across configurable timeframes.
+- **Sales Analyzer:** Review complete sales history, performance statistics, and dynamic projections for upcoming months and the year based on historical results.
+- **Bag Analyzer:** Examine detailed buy and sell information for current holdings, including customizable TradingView charts for individual coins.
+- **Dynamic DCA Calculator:** Calculate projected DCA levels, purchase costs, and position changes using ProfitTrailer's **currently active DCA settings**.
+- **Configuration Management:** View and edit PTMagic settings and configurations, as well as ProfitTrailer's **Active Configuration**, directly through the Monitor GUI.
+
+**[View Screenshots](https://github.com/PTMagicians/PTMagic/wiki/Screenshots)** | **[How PTMagic Works](https://github.com/PTMagicians/PTMagic/wiki/How-it-works)**
+
+---
+
+# Requirements and Compatibility
+
+### Software Requirements
+
+- **ProfitTrailer:** Version 2.5 or later.
+- **Operating Systems:** Windows, Linux, or macOS.
+- **Runtime:** [.NET 10](https://dotnet.microsoft.com/en-us/download/dotnet/10.0).
+
+### Supported Exchanges
+
+- **Binance** (Spot)
+- **Binance.US**
+- **Binance Futures**
+
+PTMagic 2.9 also retains legacy integrations for **Bittrex** and **Poloniex**. Bittrex has ceased trading, and current compatibility of the Poloniex integration has not been verified.
+
+When using Binance Futures, quarterly contracts are automatically disabled by the legacy filtering logic. See the [PTMagic 2.5.8 release notes](https://github.com/PTMagicians/PTMagic/releases/tag/2.5.8).
+
+### ProfitTrailer Approved
+
+PTMagic was reviewed and [officially approved](https://wiki.profittrailer.com/doku.php?id=third_party_resources) by the ProfitTrailer team as a third-party add-on.
 
 ![Official Add-on](https://i.imgur.com/ftdu5pR.png)
 
-## Contributions
-**PTMagic will always be completely FREE and OPEN SOURCE!**  All code contributions are welcome, and will be considered by the developers.  We have a few developers working hard to add new features, and keep PTMagic working, and users are welcome to show their appreciation with a small **[donation](https://github.com/PTMagicians/PTMagic/wiki/Contribute)**.  
-
----
-
-# Feature Details:
-- Define **Global Settings** based on changing market trends, to automatically modify individual settings and values for Profit Trailer's currently active PAIRS/DCA/INDICATORS settings. PT Magic can change **any setting** that is available to Profit Trailer. 
-
-- Create entire PAIRS, DCA, or INDICATORS properties files to switch between depending on market conditions.  There are no limits to the number of market conditions, or settings files you can use.  This allows for a wide variety of complete trading strategies for different market conditions.
-
-- Define **Single Market Settings** to automatically modify Profit Trailer's coin-specific settings, based on each coin's individual behavior.  **This is where PTM really shines!**  You can define as many coin-specific setting as you can imagine, for a wide variety of price action.  PTM will monitor and change the settings for every coin on your exchange based on the behaviors you specify.  From minor adjustments to completely different sets of strategies, PTM converts ProfitTrailer **from a blunt instrument to a surgical tool** that can analyze and alter each individual setting for every single coin.
-
-- Combine **Global Settings** and **Single Market Settings** to create a robust and dynamic trading strategy that ensures more protection, versatility, and profitability than any single strategy can provide -- without constant supervision and intervention!
-
-- Manage an **unlimited** number of setting triggers and strategies.  Profit Trailer has a built in ability to switch between "Bear," "Bull," and "Normal" settings based on a 24 hour trend, but with PT Magic there are **no limits to the number of market conditions and settings you can specify**: e.g., "Tanking," "LongTermBear," "IncomingBear," "OutgoingBear," "SidewaysUp," "SidewaysDown," "IncomingBull," "OutgoingBull," "SuperBull," etc...   Using **any combination of trends across any combination of timeframes**, your bot can recognize a more subtle variety of changing market conditions, allowing you to create a more robust over-all trading strategy that goes beyond a simplistic "bear" or "bull" mentality. 
- See: [Is PTMagic Necessary?](https://github.com/PTMagicians/PTMagic/wiki/Is-PTMagic-Necessary%3F)
-
-- Use PT Magic to **adjust your money management and risk management** settings based on changing market conditions, or individual coin performance.  Automatically adjusts initial purchase costs, the number of pairs allowed, leverage, keep-balance percentage, minimum buy volume, sell-wall settings, allowed spread and slippage, and any other PT setting which helps you manage your risk.
-
-- With PTMagic there is **no need to maintain "whitelists" or "blacklists"** of individual coins.  Your Single Market Settings can identify coins you wish to avoid based on their age, volume, or past behavior, and turn on **Sell Only Mode** or even disable them so they don't appear in your PBL, so you don't have to constantly manage such lists.
-
-- **Watch what your bot is doing in real time** with a compact interface designed to work on **small devices such as tablets and phones,** showing you: 
-   - Coins and their strategies in both your possible buy list and your current positions.
-   - A live representation of **current market conditions**, as well as individual trends for every coin on your exchange.  
-   - A **complete sales history and analysis** including dynamic projections for the upcoming months and year based on past performance.  
-   - A **bag analyzer** showing detailed buy and sell data for coins you currently hold, including a customizable trading view chart for each coin.  
-   - A **dynamic DCA calculator** that automatically reads your Profit Trailer settings, and generates the most accurate view possible of projected DCA costs, based on your **currently active DCA settings**.  
-   - Your current PTMagic settings and configurations, which can be edited via the GUI.
-   - Your current PT Active Config which can be edited directly via the PTMagic GUI.
-
-- A complete **[wiki](https://github.com/PTMagicians/PT-Magic/wiki) and [Discord community](https://discord.gg/KYmHMfk)** to help you refine your strategies and understand how to take advantage of the full potential of Profit Trailer using PTMagic.
-
----
-
-# Details
-
-### Software Requirements
-- [Profit Trailer](http://www.profittrailer.com)
-- Windows, Linux, or MacOS
-- .NET version 7
-
-### What does it look like?
-- Have a look at some [screenshots](https://github.com/PTMagicians/PT-Magic/wiki/Screenshots) 
-
-### What exchanges are supported?
-- PTMagic currently works with the following exchanges: **Bittrex**, **Binance**, **BinanceUS**, **BinanceFutures**, and **Poloniex**
-<br>(NOTE: When using **BinanceFutures**, quarterly contracts will be automatically disabled.  See [PTM 2.5.8 notes](https://github.com/PTMagicians/PTMagic/releases/2.5.8) for details). 
-
-### How does it work?
-- Here is a [short overview](https://github.com/PTMagicians/PT-Magic/wiki/How-it-works)
-
-### How much does it cost?
-- PTMagic will always be __FREE!__  However, small [donations](https://github.com/PTMagicians/PTMagic/wiki/Contribute) are always welcome!  Our team has worked hard to keep PTMagic working with every version of Profit Trailer, as well as adding new features, and continually improving performance.  Buy them a few beers to keep them happy, and keep PTMagic development going!
+PTMagic does not require access to your exchange account or exchange API keys. It analyzes market data and updates ProfitTrailer settings; **ProfitTrailer remains responsible for executing trades**.
 
 ---
 
 # Get Started
 
-### How do I set it up?
+### Download
 
-- Windows Setup [Start here](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-Windows)
+**[Download the Latest PTMagic Release](https://github.com/PTMagicians/PTMagic/releases/latest)**
 
-- Linux Setup [Start here](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-Linux)
+Existing users should follow the **[Update Instructions](https://github.com/PTMagicians/PTMagic/wiki/Updating-PT-Magic)** before upgrading.
 
-- MacOS Setup [Start here](https://github.com/PTMagicians/PT-Magic/wiki/Setup-PT-Magic-on-MacOS)
+### Installation Guides
 
-### More Questions?
+- [Windows Setup](https://github.com/PTMagicians/PTMagic/wiki/Setup-PT-Magic-on-Windows)
+- [Linux Setup](https://github.com/PTMagicians/PTMagic/wiki/Setup-PT-Magic-on-Linux)
+- [macOS Setup](https://github.com/PTMagicians/PTMagic/wiki/Setup-PT-Magic-on-MacOS)
 
-- To chat with other users about PTM and learn more, visit our [Discord server](https://discord.gg/KYmHMfk).
+### Documentation and Support
+
+- [How PTMagic Works](https://github.com/PTMagicians/PTMagic/wiki/How-it-works)
+- [Post-Install Checklist](https://github.com/PTMagicians/PTMagic/wiki/Post-Install-Checklist)
+- [Common Errors](https://github.com/PTMagicians/PTMagic/wiki/Common-Errors)
+- [Support](https://github.com/PTMagicians/PTMagic/wiki/Support)
+- [Discord Community](https://discord.gg/KYmHMfk)
 
 ---
 
-# Help!
+# About PTMagic
 
-- [Post Install Checklist](https://github.com/PTMagicians/PT-Magic/wiki/Post-Install-Checklist)
-- [Common Errors](https://github.com/PTMagicians/PT-Magic/wiki/Common-Errors)
-- [Support](https://github.com/PTMagicians/PT-Magic/wiki/Support)
+PTMagic was originally developed by **Legedric (Christian Kühl)** and **TwixRaider** for their personal use before being released free to the public in February 2018.
 
----
+Following a period of inactivity by the original creator, community developers continued the project in a new repository in December 2018 to maintain compatibility with ProfitTrailer and continue adding improvements. The original repository remains available for historical reference.
 
-# License
-![Creative Commons Attribution-NonCommercial 4.0 International License](https://i.creativecommons.org/l/by-nc/4.0/88x31.png)  
-This work is licensed under a [Creative Commons Attribution-NonCommercial 4.0 International License](http://creativecommons.org/licenses/by-nc/4.0/).
+### Contributions and Donations
 
-### Why are you doing all this for free?
-Because we can. Yes, it is as simple as that. Well... and because we have fun developing software. 
+**PTMagic is completely FREE**, with publicly available source code. Code contributions, bug reports, and feature suggestions are welcome.
 
-### Why are there two repositories for this project?
-After the original creator of PTMagic briefly went MIA, those of us committed to continuing the project cloned the repository in December 2018 in order to more easily access, administer, and further develop and update it, to keep it functioning with the latest versions of Profit Trailer.  The original repository still contains a history of older issues and enhancement requests for future reference, however it is no longer being updated.
+Development and maintenance are supported by volunteer contributors. If you appreciate their work, consider making a **[donation](https://github.com/PTMagicians/PTMagic/wiki/Contribute)**.
+
+### License
+
+![Creative Commons Attribution-NonCommercial 4.0 International License](https://i.creativecommons.org/l/by-nc/4.0/88x31.png)
+
+PTMagic is licensed under the **[Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/)**. See the [repository license](https://github.com/PTMagicians/PTMagic/blob/master/LICENSE.md) for details.
 
 ---
 
 # Disclaimer
-By using, or simply downloading, Profit Trailer Magic you understand and accept the following Terms of Use:  
-- Profit Trailer Magic is provided "AS IS" without warranty of any kind
-- Profit Trailer Magic is able to remove or limit any features at any time
-- Profit Trailer Magic may not be accounted for any loss of data, funds, or any other effects on Profit Trailer or the systems running it
-- Profit Trailer Magic does not own any data the program may have access to while it is running 
 
+By downloading or using Profit Trailer Magic, you acknowledge and accept the following:
 
+- Profit Trailer Magic is provided **"AS IS"**, without warranty of any kind.
+- Profit Trailer Magic may modify, remove, or limit features at any time.
+- The developers accept no responsibility for loss of funds, data, or other adverse effects involving ProfitTrailer or the systems on which it operates.
+- Profit Trailer Magic does not claim ownership of data it accesses or processes while running.
+
+**Automated cryptocurrency trading involves financial risk.** PTMagic does not guarantee profitability or prevent trading losses.
