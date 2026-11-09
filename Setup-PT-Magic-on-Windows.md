@@ -5,6 +5,4 @@
 
 2. **Download** and install [ASP.NET Core Runtime (Hosting Bundle)](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) here:
 
-   https://dotnet.microsoft.com/en-us/download/dotnet/10.0
-
 3. Follow the PT Magic [Setup Guide](https://github.com/PTMagicians/PT-Magic/wiki/Setup-Guide)
