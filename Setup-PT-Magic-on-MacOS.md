@@ -5,8 +5,12 @@
 ## Quick Start
 To run PTMagic on a Mac you have to install .NET Core and a webserver. 
 
-### Download and setup ASP.NET Core
-Click this [link](https://dotnet.microsoft.com/en-us/download/dotnet/7.0) to find instructions to download and setup .NET 7 (Hosting Bundle) on your Mac.
+### Download and setup ASP.NET Core and the .NET Runtime version 10
+Go to https://dotnet.microsoft.com/en-us/download/dotnet/10.0 to download. You'll need:
+
+1. .NET Desktop Runtime
+2. ASP.NET Core Runtime
+
 
 ### Configure PT Magic
 After installing .NET Core proceed with the [setup guide](https://github.com/PTMagicians/PT-Magic/wiki/Setup-Guide) to configure your installation. After that go to the **PT Magic** folder in a terminal window and start with the command
