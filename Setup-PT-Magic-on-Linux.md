@@ -24,7 +24,7 @@ You shouldn't need to reboot.
 1. Create the installation directory: `sudo mkdir -p /var/opt/PTMagic`
 2. Set directory ownership: `sudo chown -R "$USER:$(id -gn)" /var/opt/PTMagic`
 3. Download the updater from Github which installs to `/var/opt/ptmagic` by default: `curl -fsSL https://raw.githubusercontent.com/PTMagicians/PTMagic/master/install-linux.sh | sudo bash`
-(for a custom directory, change `sudo bash` to `sudo bash -s -- `/yourpath/yourdirectory`)
+(for a custom directory, change `sudo bash` to `sudo bash -s -- /yourpath/yourdirectory`)
 
 ### Configure PT Magic
 If this is a new installation the default files `settings.analyzer.json`, `settings.general.json`, and `/_presets/Default` will be moved into the main folder.  If you are updating, all your settings files will remain intact.  
