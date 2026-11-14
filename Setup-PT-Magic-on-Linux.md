@@ -10,19 +10,29 @@
 To run PTMagic on a Linux server you have to install Microsoft .NET. The steps and commands are slightly different for each Linux distribution, so you need to find the instructions that are right for your Linux flavour.
 
 ### Download and setup .Net 10
+
 `sudo apt install -y aspnetcore-runtime-10.0`
+
 Or go to https://dotnet.microsoft.com/en-us/download/dotnet/10.0 to download. You'll need:
 - .NET Desktop Runtime
 - ASP.NET Core Runtime
 
 Verify both required runtimes (Microsoft.NETCore.App & Microsoft.AspNetCore.App) are available:
+
 `dotnet --list-runtimes`
+
 You shouldn't need to reboot.
 
 ### Setup PTMagic
-1. Create the installation directory: `sudo mkdir -p /var/opt/PTMagic`
-2. Set directory ownership: `sudo chown -R "$USER:$(id -gn)" /var/opt/PTMagic`
-3. Run the updater from Github which installs to `/var/opt/ptmagic` by default: `curl -fsSL https://raw.githubusercontent.com/PTMagicians/PTMagic/master/install-linux.sh | sudo bash`
+1. Create the installation directory: 
+`sudo mkdir -p /var/opt/PTMagic`
+
+2. Set directory ownership: 
+`sudo chown -R "$USER:$(id -gn)" /var/opt/PTMagic`
+
+3. Run the updater from Github which installs to `/var/opt/ptmagic` by default
+`curl -fsSL https://raw.githubusercontent.com/PTMagicians/PTMagic/master/install-linux.sh | sudo bash`
+
 (for a custom directory, change `sudo bash` to `sudo bash -s -- /yourpath/yourdirectory`)
 
 ### Configure PT Magic
@@ -30,66 +40,98 @@ If this is a new installation the default files `settings.analyzer.json`, `setti
 
 After installing, proceed with the [setup guide](https://github.com/PTMagicians/PT-Magic/wiki/Setup-Guide) to understand how to configure your installation.  You can use [nano](https://www.nano-editor.org/download.php) to edit your configuration files via SSH, or edit them elsewhere and move them to your server.
 
-To start the application type `cd /var/opt/ptmagic && dotnet PTMagic.dll`. then the monitor folder and type `cd /var/opt/ptmagic && dotnet Monitor/Monitor.dll`
+To start the PTMagic application
+`cd /var/opt/ptmagic && dotnet PTMagic.dll`
+
+To start the monitor
+`cd /var/opt/ptmagic && dotnet Monitor/Monitor.dll`
 
 If something is not working as expected please have a look at our [Post-Install Checklist](https://github.com/PTMagicians/PT-Magic/wiki/Post-Install-Checklist) and other wiki pages.
 
-### Automate startup with pm2
 
-1. Install npm and pm2
+### Automate startup with PM2
 
-> sudo apt-get install nodejs
-> sudo apt-get install npm
-> sudo npm install pm2 -g
+1. Install npm and PM2
 
-2. Create a JSON file for pm2
+```bash
+sudo apt install -y nodejs npm
+sudo npm install -g pm2
+```
 
-In the command line, navigate to your ProfitTrailer Magic directory.
+2. Create a JSON file for PM2
 
-We will now create a pm2 startup file for the core Profit Trailer Magic application.
+Navigate to your PTMagic installation directory:
 
-> sudo nano pm2-PTM-core.json
+```bash
+cd /var/opt/ptmagic
+```
 
-Copy and paste the following:
+Create a PM2 startup file for PTMagic Core:
 
-> {
->   "apps": [{
->   "name": "ptm-core",
->   "cwd": ".",
->   "script": "PTMagic.dll",
->   "node_args": [],
->   "log_date_format": "YYYY-MM-DD HH:mm Z",
->   "exec_interpreter": "dotnet",
->   "exec_mode": "fork",
->   "autorestart": true
->  }]
-> }
-
-We will now create a pm2 startup file for the Profit Trailer Magic Monitor application.
-
-> sudo nano pm2-PTM-monitor.json
+```bash
+nano pm2-PTM-core.json
+```
 
 Copy and paste the following:
 
->{
->  "apps": [{
->   "name": "ptm-monitor",
->   "cwd": ".",
->   "script": "Monitor/Monitor.dll",
->   "node_args": [],
->   "log_date_format": "YYYY-MM-DD HH:mm Z",
->   "exec_interpreter": "dotnet",
->   "exec_mode": "fork",
->   "autorestart": true
->  }]
->}
+```json
+{
+  "apps": [{
+    "name": "ptm-core",
+    "cwd": "/var/opt/ptmagic",
+    "script": "PTMagic.dll",
+    "exec_interpreter": "dotnet",
+    "exec_mode": "fork",
+    "autorestart": true
+  }]
+}
+```
 
-3. From your ProfitTrailer Magic directory, start up your files using pm2
+Create a PM2 startup file for the Monitor:
 
-> pm2 start pm2-PTM-core.json
-> pm2 start pm2-PTM-monitor.json
+```bash
+nano pm2-PTM-monitor.json
+```
 
-4. Automate startup
+Copy and paste the following:
 
-> pm2 save
-> pm2 startup
+```json
+{
+  "apps": [{
+    "name": "ptm-monitor",
+    "cwd": "/var/opt/ptmagic/Monitor",
+    "script": "Monitor.dll",
+    "exec_interpreter": "dotnet",
+    "exec_mode": "fork",
+    "autorestart": true
+  }]
+}
+```
+
+Replace `/var/opt/ptmagic` with your installation directory if different.
+
+3. Start PTMagic and Monitor
+
+```bash
+pm2 start pm2-PTM-core.json
+pm2 start pm2-PTM-monitor.json
+```
+
+4. Automate startup after reboot
+
+```bash
+pm2 startup
+```
+
+Run the command PM2 displays, then:
+
+```bash
+pm2 save
+```
+
+5. View logs
+
+```bash
+pm2 logs ptm-core
+pm2 logs ptm-monitor
+```
