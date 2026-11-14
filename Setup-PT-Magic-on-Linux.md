@@ -28,16 +28,13 @@ You shouldn't need to reboot.
 (for a custom directory, change `sudo bash` to `sudo bash -s -- `/yourpath/yourdirectory`)
 
 ### Configure PT Magic
-After installing .NET Core proceed with the [setup guide](https://github.com/PTMagicians/PT-Magic/wiki/Setup-Guide) to configure your installation. After that go to the **PT Magic** folder in a terminal window and start with the command
+If this is a new installation the default files `settings.analyzer.json`, `settings.general.json`, and `/_presets/Default` will be moved into the main folder.  If you are updating, all your settings files will remain intact.
 
-> dotnet PTMagic.dll
+After installing, proceed with the [setup guide](https://github.com/PTMagicians/PT-Magic/wiki/Setup-Guide) to understand how to configure your installation. 
 
-and the monitor application with
+To start the application, go to your ptmagic installation folder in a terminal window, and type `dotnet PTMagic.dll`. then the monitor folder and type `dotnet Monitor/Monitor.dll`
 
-> dotnet Monitor/Monitor.dll
-
-
-If something is not working as expected please have a look at our [Post-Install Checklist](https://github.com/PTMagicians/PT-Magic/wiki/Post-Install-Checklist) and [FAQ](https://github.com/Legedric/ptmagic/wiki/FAQ-and-Tips).
+If something is not working as expected please have a look at our [Post-Install Checklist](https://github.com/PTMagicians/PT-Magic/wiki/Post-Install-Checklist) and other wiki pages.
 
 ### Automate startup with pm2
 
