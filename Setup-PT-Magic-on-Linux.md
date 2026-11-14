@@ -31,7 +31,7 @@ If this is a new installation the default files `settings.analyzer.json`, `setti
 
 After installing, proceed with the [setup guide](https://github.com/PTMagicians/PT-Magic/wiki/Setup-Guide) to understand how to configure your installation.  You can use [nano](https://www.nano-editor.org/download.php) to edit your configuration files via SSH, or edit them elsewhere and move them to your server.
 
-To start the application, go to your ptmagic installation folder in a terminal window, and type `dotnet PTMagic.dll`. then the monitor folder and type `dotnet Monitor/Monitor.dll`
+To start the application type `cd /var/opt/ptmagic && dotnet PTMagic.dll`. then the monitor folder and type `dotnet Monitor/Monitor.dll`
 
 If something is not working as expected please have a look at our [Post-Install Checklist](https://github.com/PTMagicians/PT-Magic/wiki/Post-Install-Checklist) and other wiki pages.
 
