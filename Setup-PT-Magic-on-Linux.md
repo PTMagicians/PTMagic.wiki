@@ -10,7 +10,6 @@
 To run PTMagic on a Linux server you have to install Microsoft .NET. The steps and commands are slightly different for each Linux distribution, so you need to find the instructions that are right for your Linux flavour.
 
 ### Download and setup .Net 10
-
 `sudo apt install -y aspnetcore-runtime-10.0`
 Or go to https://dotnet.microsoft.com/en-us/download/dotnet/10.0 to download. You'll need:
 - .NET Desktop Runtime
@@ -23,7 +22,7 @@ You shouldn't need to reboot.
 ### Setup PTMagic
 1. Create the installation directory: `sudo mkdir -p /var/opt/PTMagic`
 2. Set directory ownership: `sudo chown -R "$USER:$(id -gn)" /var/opt/PTMagic`
-3. Download the updater from Github which installs to `/var/opt/ptmagic` by default: `curl -fsSL https://raw.githubusercontent.com/PTMagicians/PTMagic/master/install-linux.sh | sudo bash`
+3. Run the updater from Github which installs to `/var/opt/ptmagic` by default: `curl -fsSL https://raw.githubusercontent.com/PTMagicians/PTMagic/master/install-linux.sh | sudo bash`
 (for a custom directory, change `sudo bash` to `sudo bash -s -- /yourpath/yourdirectory`)
 
 ### Configure PT Magic
