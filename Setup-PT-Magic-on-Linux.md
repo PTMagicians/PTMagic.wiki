@@ -1,7 +1,5 @@
 **Important: Please do not install PTMagic if you are already running Profit Trailer Feeder. Both tools write to your bot.PROPERTIES files and there may be side effects.**
 
-**Note:** As we are no Linux experts we are not able to support you with Linux specific issues.
-
 ### Other Guides
 
 **Neomelb** created a posting that has instructions on how to setup PT Magic on Ubuntu in _Chinese_ [here](https://steemit.com/ptmagic/@neomelb/ubuntu-linux-ptmagic-profittrailer) and **Nidkil** in English [here](http://nidkil.me/2018/02/19/pt-magic-setup-on-ubuntu-17-10/).
@@ -9,53 +7,25 @@
 **A Rasberry Pi Thread** See [here](https://github.com/Heler554/ProfitTrailer/wiki/PTMagic-on-Raspberry-Pi).
 
 ## Quick Start
-To run PTMagic on a Linux server you have to install .NET Core and a webserver. The steps and commands are slightly different for each Linux distribution, so you need to find the instructions that are right for your Linux flavour.
+To run PTMagic on a Linux server you have to install Microsoft .NET. The steps and commands are slightly different for each Linux distribution, so you need to find the instructions that are right for your Linux flavour.
 
-### Download and setup ASP.NET Core and the .NET Runtime
-Go to https://dotnet.microsoft.com/en-us/download/dotnet/10.0 to download. You'll need:
+### Download and setup .Net 10
+`sudo apt install -y aspnetcore-runtime-10.0`
 
-1. .NET Desktop Runtime
-2. ASP.NET Core Runtime
+Or go to https://dotnet.microsoft.com/en-us/download/dotnet/10.0 to download. You'll need:
+- .NET Desktop Runtime
+- ASP.NET Core Runtime
 
-Once downloaded, extract the both files using:
+Verify both required runtimes (Microsoft.NETCore.App & Microsoft.AspNetCore.App) are available:
+`dotnet --list-runtimes`
 
-> sudo tar zxf dotnet-aspnetcore-runtime-3.1.13-linux-arm64.tar -C /opt/dotnet/dotnet-runtime-3.1.13/
-
-> sudo tar zxf dotnet-runtime-3.1.13-linux.tar -C /opt/dotnet/dotnet-runtime-3.1.13/
-
-Now, let's verify that dotnet works:
-
-> cd /usr/share/dotnet/
-> ls -lisa
-> ./dotnet --info
-
-Now, let's get it working from any directory:
-
-> sudo nano ./profile
-
-Scroll right down to the bottom and add the following:
-
-> export PATH=$PATH:/opt/dotnet/dotnet-runtime-3.1.13
-> export DOTNET_ROOT=/opt/dotnet/dotnet-runtime3.1.13
-
-Save and export the file.
-
-Now we need to reboot the system to apply the environment change.
-
-> sudo reboot
-
-Once rebooted, you should be able to use dotnet from any folder with the following command, this verifies dotnet is installed correctly.
-
-> dotnet --info
-
-**Note:** Failing the manual method, you can also install the .NET framework runtime package store with the package manager manually with:
-
-> apt-get install aspnetcore-store-3.1.13
-
-This installs a lot of packages for offline usage that is needed by ASP.NET Core (PT Magic monitor).
+You shouldn't need to reboot.
 
 ### Setup PTMagic monitor website
-To access the PTMagic monitor website (running on port 5000) you need to install and configure the Apache webserver on your machine and setup a reverse proxy for port 80. An example walkthrough can be found [here](https://blog.todotnet.com/2017/07/publishing-and-running-your-asp-net-core-project-on-linux/).
+1. Create the installation directory: `sudo mkdir -p /var/opt/PTMagic`
+2. Set directory ownership: `sudo chown -R "$USER:$(id -gn)" /var/opt/PTMagic`
+3. Download the updater from Github which installs to `/var/opt/ptmagic` by default: `curl -fsSL https://raw.githubusercontent.com/PTMagicians/PTMagic/master/install-linux.sh | sudo bash`
+(for a custom directory, change `sudo bash` to `sudo bash -s -- `/yourpath/yourdirectory`)
 
 ### Configure PT Magic
 After installing .NET Core proceed with the [setup guide](https://github.com/PTMagicians/PT-Magic/wiki/Setup-Guide) to configure your installation. After that go to the **PT Magic** folder in a terminal window and start with the command
